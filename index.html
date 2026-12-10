@@ -1,0 +1,1327 @@
+<!-- Shubh Vivah — Responsive -->
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <audio id="bg-music" src="assets/bgm.mp3" autoplay></audio>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Pragya Agarwal &amp; Dr. Shubham Singhal — Shubh Vivah | 16 Feb 2027, Alwar</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'zari-gold': '#D4AF37',
+                        'peacock-teal': '#0F6D6E',
+                        'rani-pink': '#B81457',
+                        'dupatta-red': '#B42733',
+                        'blush-peach': '#F8B4A0',
+                        'light-primary': '#900041',
+                        'light-on-primary': '#FFFFFF',
+                        'light-primary-container': '#B81457',
+                        'light-on-primary-container': '#FFCCD6',
+                        'light-secondary': '#7E5700',
+                        'light-on-secondary': '#FFFFFF',
+                        'light-secondary-container': '#FEC665',
+                        'light-on-secondary-container': '#755100',
+                        'light-tertiary': '#92071F',
+                        'light-on-tertiary': '#FFFFFF',
+                        'light-tertiary-container': '#B42733',
+                        'light-on-tertiary-container': '#FFCECC',
+                        'light-error': '#BA1A1A',
+                        'light-on-error': '#FFFFFF',
+                        'light-error-container': '#FFDAD6',
+                        'light-on-error-container': '#93000A',
+                        'light-background': '#FFF8F7',
+                        'light-on-background': '#26181B',
+                        'light-surface': '#FFF8F7',
+                        'light-surface-dim': '#EED4D8',
+                        'light-surface-bright': '#FFF8F7',
+                        'light-surface-container-lowest': '#FFFFFF',
+                        'light-surface-container-low': '#FFF0F1',
+                        'light-surface-container': '#FFE8EC',
+                        'light-surface-container-high': '#FCE2E6',
+                        'light-surface-container-highest': '#F6DCE0',
+                        'light-on-surface': '#26181B',
+                        'light-surface-variant': '#FEDAE0',
+                        'light-on-surface-variant': '#594045',
+                        'light-outline': '#8D7075',
+                        'light-outline-variant': '#E0BEC4',
+                        'light-inverse-surface': '#3C2C2F',
+                        'light-inverse-on-surface': '#FFECEE',
+                        'light-inverse-primary': '#FFB1C2',
+                        'light-shadow': '#000000',
+                        'light-scrim': '#000000',
+                        'dark-primary': '#FFB1C2',
+                        'dark-on-primary': '#66002C',
+                        'dark-primary-container': '#B81457',
+                        'dark-on-primary-container': '#FFCCD6',
+                        'dark-secondary': '#F5BD5D',
+                        'dark-on-secondary': '#422C00',
+                        'dark-secondary-container': '#8D6301',
+                        'dark-on-secondary-container': '#FFE9CB',
+                        'dark-tertiary': '#FFB3B1',
+                        'dark-on-tertiary': '#680012',
+                        'dark-tertiary-container': '#B42733',
+                        'dark-on-tertiary-container': '#FFCECC',
+                        'dark-error': '#FFB4AB',
+                        'dark-on-error': '#690005',
+                        'dark-error-container': '#93000A',
+                        'dark-on-error-container': '#FFDAD6',
+                        'dark-background': '#1D1013',
+                        'dark-on-background': '#F6DCE0',
+                        'dark-surface': '#1D1013',
+                        'dark-surface-dim': '#1D1013',
+                        'dark-surface-bright': '#463538',
+                        'dark-surface-container-lowest': '#170B0D',
+                        'dark-surface-container-low': '#26181B',
+                        'dark-surface-container': '#2A1C1F',
+                        'dark-surface-container-high': '#352629',
+                        'dark-surface-container-highest': '#413034',
+                        'dark-on-surface': '#F6DCE0',
+                        'dark-surface-variant': '#594045',
+                        'dark-on-surface-variant': '#E0BEC4',
+                        'dark-outline': '#A8898F',
+                        'dark-outline-variant': '#594045',
+                        'dark-inverse-surface': '#F6DCE0',
+                        'dark-inverse-on-surface': '#3C2C2F',
+                        'dark-inverse-primary': '#B71357',
+                        'dark-shadow': '#000000',
+                        'dark-scrim': '#000000',
+                    },
+                    borderRadius: {
+                        'sm': '6px',
+                        'DEFAULT': '12px',
+                        'md': '16px',
+                        'lg': '24px',
+                        'xl': '32px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'gutter-xs': '4px',
+                        'gutter-sm': '8px',
+                        'gutter-md': '16px',
+                        'gutter-lg': '24px',
+                        'gutter-xl': '32px',
+                        'section': '64px',
+                        'page-margin': '24px',
+                    },
+                    fontFamily: {
+                        'display': ['"Cormorant Garamond"', 'sans-serif'],
+                        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+                        'title': ['"Lato"', 'sans-serif'],
+                        'body': ['"Lato"', 'sans-serif'],
+                        'label': ['"Lato"', 'sans-serif'],
+                        'mono': ['"Spline Sans Mono"', 'monospace'],
+                    },
+                    fontSize: {
+                        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+                        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+                        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+                        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+                        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+                        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+                        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+                        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+                        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+                        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+                        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+                        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+                        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+                    },
+                    transitionDuration: {
+                        'state-change': '150ms',
+                        'surface-enter': '300ms',
+                        'butterfly-flap': '420ms',
+                    },
+                    transitionDelay: {
+                        'state-change': '0ms',
+                        'surface-enter': '0ms',
+                        'butterfly-flap': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'state-change': 'ease-out',
+                        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                        'butterfly-flap': 'ease-in-out',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Lato:wght@400;700&amp;family=Noto+Sans+Devanagari:wght@400;500;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        @keyframes wingFlapLeft {
+
+            0%,
+            100% {
+                transform: scaleX(1) rotate(0deg);
+            }
+
+            50% {
+                transform: scaleX(0.32) rotate(-8deg);
+            }
+        }
+
+        @keyframes wingFlapRight {
+
+            0%,
+            100% {
+                transform: scaleX(1) rotate(0deg);
+            }
+
+            50% {
+                transform: scaleX(0.32) rotate(8deg);
+            }
+        }
+
+        @keyframes butterflyGlideA {
+
+            0%,
+            100% {
+                transform: translate3d(0px, 0px, 0px) rotate(-6deg);
+            }
+
+            35% {
+                transform: translate3d(18px, -14px, 0px) rotate(4deg);
+            }
+
+            70% {
+                transform: translate3d(-10px, -22px, 0px) rotate(-10deg);
+            }
+        }
+
+        @keyframes butterflyGlideB {
+
+            0%,
+            100% {
+                transform: translate3d(0px, 0px, 0px) rotate(8deg);
+            }
+
+            40% {
+                transform: translate3d(-22px, -16px, 0px) rotate(-5deg);
+            }
+
+            75% {
+                transform: translate3d(12px, -8px, 0px) rotate(12deg);
+            }
+        }
+
+        .wing-left {
+            transform-box: fill-box;
+            transform-origin: right center;
+            animation: wingFlapLeft 420ms ease-in-out infinite;
+        }
+
+        .wing-right {
+            transform-box: fill-box;
+            transform-origin: left center;
+            animation: wingFlapRight 420ms ease-in-out infinite;
+        }
+
+        .butterfly-a {
+            animation: butterflyGlideA 7s ease-in-out infinite;
+        }
+
+        .butterfly-b {
+            animation: butterflyGlideB 8.5s ease-in-out infinite;
+        }
+
+        .butterfly-c {
+            animation: butterflyGlideA 6.2s ease-in-out infinite reverse;
+        }
+
+        .cursor-butterfly {
+            position: fixed;
+            top: 0;
+            left: 0;
+            will-change: transform;
+            pointer-events: none;
+            filter: drop-shadow(0 2px 4px rgba(38, 24, 27, 0.16));
+        }
+
+        html[lang="hi"] body {
+            font-family: "Noto Sans Devanagari", "Lato", sans-serif;
+        }
+
+        @keyframes twinkleBulb {
+
+            0%,
+            100% {
+                opacity: 0.45;
+                transform: scale(0.9);
+                filter: drop-shadow(0 0 2px rgba(212, 175, 55, 0.5));
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.18);
+                filter: drop-shadow(0 0 6px rgba(245, 208, 97, 0.95));
+            }
+        }
+
+        .festive-card {
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 28px -8px rgba(106, 13, 37, 0.14), 0 0 18px -4px rgba(212, 175, 55, 0.18);
+        }
+
+        .festive-card>*:not(.card-decor) {
+            position: relative;
+            z-index: 2;
+        }
+
+        .card-decor {
+            position: absolute;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .card-lights {
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 18px;
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            padding: 0 14px;
+            border-top: 1px dashed rgba(212, 175, 55, 0.55);
+        }
+
+        .card-light-bulb {
+            width: 7px;
+            height: 9px;
+            border-radius: 50% 50% 60% 60%;
+            margin-top: 2px;
+            animation: twinkleBulb 2.4s ease-in-out infinite;
+        }
+
+        .card-light-bulb:nth-child(3n+1) {
+            background: radial-gradient(circle at 35% 35%, #FFFDF5, #F5D061 65%, #D4AF37);
+            animation-delay: 0s;
+        }
+
+        .card-light-bulb:nth-child(3n+2) {
+            background: radial-gradient(circle at 35% 35%, #FCE4EC, #F48FB1 65%, #C2185B);
+            animation-delay: 0.7s;
+        }
+
+        .card-light-bulb:nth-child(3n) {
+            background: radial-gradient(circle at 35% 35%, #F3E5F5, #CE93D8 65%, #7B1FA2);
+            animation-delay: 1.4s;
+        }
+
+        .card-flower-tl {
+            top: -4px;
+            left: -4px;
+            width: 44px;
+            height: 44px;
+            opacity: 0.9;
+        }
+
+        .card-flower-br {
+            bottom: -4px;
+            right: -4px;
+            width: 44px;
+            height: 44px;
+            opacity: 0.9;
+            transform: rotate(180deg);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .wing-left,
+            .wing-right,
+            .butterfly-a,
+            .butterfly-b,
+            .butterfly-c,
+            .card-light-bulb {
+                animation: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+    <div class="min-h-screen flex flex-col relative overflow-x-hidden">
+
+        <!-- Top Crimson Dupatta Ribbon -->
+        <div class="w-full h-1.5 md:h-2 bg-dupatta-red"></div>
+
+        <!-- Upper-Right Language Flip Switch (English / हिन्दी) -->
+        <div class="fixed top-4 right-4 z-40">
+            <button id="lang-switch" type="button" role="switch" aria-checked="false"
+                aria-label="Toggle language between English and Hindi"
+                class="group relative inline-flex items-center rounded-full bg-light-surface-container-lowest/95 backdrop-blur-md border border-zari-gold p-1 shadow-md transition-shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span id="lang-pill" aria-hidden="true"
+                    class="absolute left-1 top-1 bottom-1 w-[calc(50%-4px)] rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+                <span id="lang-label-en"
+                    class="relative z-10 min-w-[44px] px-2.5 py-1 text-center font-label text-label-sm tracking-wide text-light-on-primary transition-colors duration-state-change">
+                    EN
+                </span>
+                <span id="lang-label-hi"
+                    class="relative z-10 min-w-[44px] px-2.5 py-1 text-center font-label text-label-sm tracking-wide text-light-on-surface transition-colors duration-state-change">
+                    हिन्दी
+                </span>
+            </button>
+        </div>
+
+        <main id="top" class="flex-1">
+
+            <!-- HERO SECTION -->
+            <section
+                class="relative bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+                <!-- Decorative Flying Butterflies (Theme Colors) -->
+                <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+                    <!-- Butterfly 1: Rani Pink -->
+                    <div class="butterfly-a absolute top-6 left-4 lg:top-14 lg:left-12 opacity-90">
+                        <svg width="34" height="28" viewBox="0 0 34 28" fill="none"
+                            class="w-7 h-6 lg:w-[34px] lg:h-[28px]">
+                            <g class="wing-left">
+                                <path d="M16 14C10 4 2 2 2 10C2 15 9 17 16 15Z" fill="#B81457"></path>
+                                <path d="M16 15C10 17 5 22 8 25C11 27 15 21 16 16Z" fill="#D4AF37" opacity="0.85">
+                                </path>
+                            </g>
+                            <g class="wing-right">
+                                <path d="M18 14C24 4 32 2 32 10C32 15 25 17 18 15Z" fill="#B81457"></path>
+                                <path d="M18 15C24 17 29 22 26 25C23 27 19 21 18 16Z" fill="#D4AF37" opacity="0.85">
+                                </path>
+                            </g>
+                            <rect x="16.2" y="9" width="1.6" height="11" rx="0.8" fill="#26181B"></rect>
+                        </svg>
+                    </div>
+                    <!-- Butterfly 2: Peacock Teal -->
+                    <div class="butterfly-b absolute top-14 right-4 lg:top-28 lg:right-16 opacity-90">
+                        <svg width="30" height="24" viewBox="0 0 34 28" fill="none"
+                            class="w-6 h-5 lg:w-[30px] lg:h-[24px]">
+                            <g class="wing-left">
+                                <path d="M16 14C10 4 2 2 2 10C2 15 9 17 16 15Z" fill="#0F6D6E"></path>
+                                <path d="M16 15C10 17 5 22 8 25C11 27 15 21 16 16Z" fill="#F8B4A0"></path>
+                            </g>
+                            <g class="wing-right">
+                                <path d="M18 14C24 4 32 2 32 10C32 15 25 17 18 15Z" fill="#0F6D6E"></path>
+                                <path d="M18 15C24 17 29 22 26 25C23 27 19 21 18 16Z" fill="#F8B4A0"></path>
+                            </g>
+                            <rect x="16.2" y="9" width="1.6" height="11" rx="0.8" fill="#26181B"></rect>
+                        </svg>
+                    </div>
+                    <!-- Butterfly 3: Zari Gold & Crimson -->
+                    <div class="hidden sm:block butterfly-c absolute bottom-16 left-1/3 opacity-85">
+                        <svg width="26" height="22" viewBox="0 0 34 28" fill="none">
+                            <g class="wing-left">
+                                <path d="M16 14C10 4 2 2 2 10C2 15 9 17 16 15Z" fill="#D4AF37"></path>
+                                <path d="M16 15C10 17 5 22 8 25C11 27 15 21 16 16Z" fill="#B42733"></path>
+                            </g>
+                            <g class="wing-right">
+                                <path d="M18 14C24 4 32 2 32 10C32 15 25 17 18 15Z" fill="#D4AF37"></path>
+                                <path d="M18 15C24 17 29 22 26 25C23 27 19 21 18 16Z" fill="#B42733"></path>
+                            </g>
+                            <rect x="16.2" y="9" width="1.6" height="11" rx="0.8" fill="#26181B"></rect>
+                        </svg>
+                    </div>
+                </div>
+
+                <div
+                    class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl pt-gutter-xl lg:pt-section flex flex-col items-center text-center gap-gutter-sm relative z-10">
+                    <img src="assets/ganesh.png" alt="Shree Ganeshaya Namah"
+                        class="w-16 h-16 sm:w-20 sm:h-20 object-contain">
+                    <p class="font-body text-body-md md:text-body-lg text-light-secondary"
+                        data-design-text-token="body-lg" data-i18n="hero.subtitle">
+                        Together with their families, two healers begin a sacred lifelong journey
+                    </p>
+                </div>
+
+                <div
+                    class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-gutter-lg lg:py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center relative z-10">
+                    <!-- Left Column (Desktop) / Bottom (Mobile): Sacred Invocation & Couple Title -->
+                    <div
+                        class="order-2 lg:order-1 lg:col-span-7 flex flex-col items-center text-center lg:items-start lg:text-left gap-gutter-md lg:gap-gutter-lg">
+                        <p id="hero-personal-greeting"
+                            class="hidden font-display text-headline-md md:text-headline-lg text-light-primary font-semibold">
+                        </p>
+
+                        <div class="flex flex-col gap-gutter-xs sm:gap-gutter-sm">
+                            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance"
+                                data-design-text-token="display-lg" data-i18n-html="hero.title">
+                                Dr. Pragya <span class="text-zari-gold italic">&amp;</span> Dr. Shubham
+                            </h1>
+                            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty"
+                                data-design-text-token="body-lg" data-i18n="hero.desc">
+                                Join us in the royal sandstone courtyards of Alwar, Rajasthan as we celebrate four
+                                auspicious rituals of love, music, and sacred vows.
+                            </p>
+                        </div>
+
+                        <!-- Date & Location Strip -->
+                        <div class="w-full grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm sm:gap-gutter-md pt-gutter-xs">
+                            <div
+                                class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                                <span class="font-label text-label-sm text-light-on-surface-variant"
+                                    data-design-text-token="label-sm" data-i18n="hero.dateLabel">Wedding Date</span>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums"
+                                    data-design-text-token="mono-md" data-i18n="hero.dateValue">16 Feb 2027</span>
+                            </div>
+                            <div
+                                class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                                <span class="font-label text-label-sm text-light-on-surface-variant"
+                                    data-design-text-token="label-sm" data-i18n="hero.muhuratLabel">Shubh Muhurat</span>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums"
+                                    data-design-text-token="mono-md" data-i18n="hero.muhuratValue">7:30 PM IST</span>
+                            </div>
+                            <div
+                                class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                                <span class="font-label text-label-sm text-light-on-surface-variant"
+                                    data-design-text-token="label-sm" data-i18n="hero.cityLabel">Celebration City</span>
+                                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md"
+                                    data-i18n="hero.cityValue">Alwar, RJ</span>
+                            </div>
+                        </div>
+
+                        <!-- Primary & Secondary Actions -->
+                        <div
+                            class="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm sm:gap-gutter-md">
+                            <!-- COMPONENT: button-primary -->
+                            <a href="#schedule" data-component-id="button-primary" data-component-type="button"
+                                data-component-variant="primary"
+                                class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95">
+                                <span data-design-text-token="label-lg" data-i18n="hero.ctaPrimary">View
+                                    Ceremonies</span>
+                            </a>
+
+                            <!-- COMPONENT: button-secondary -->
+                            <a href="#venue" data-component-id="button-secondary" data-component-type="button"
+                                data-component-variant="secondary"
+                                class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+                                <span data-design-text-token="label-lg" data-i18n="hero.ctaSecondary">View Venue</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column (Desktop) / Top (Mobile): Arched Radha-Krishna & Peacock Frame -->
+                    <div class="order-1 lg:order-2 lg:col-span-5 flex justify-center">
+                        <div class="relative w-60 sm:w-80 lg:w-full max-w-md">
+                            <div
+                                class="rounded-t-full rounded-b-lg p-1.5 sm:p-gutter-sm bg-light-surface-container-lowest border-2 border-zari-gold shadow-md lg:shadow-lg">
+                                <img src="./assets/header.jpeg"
+                                    alt="Shree Radha and Krishna miniature illustration with peacock feather and crimson dupatta"
+                                    class="w-full aspect-[3/4] object-cover rounded-t-full rounded-b-md">
+                            </div>
+                            <!-- Red Dupatta Accent Badge -->
+                            <!-- <div class="mt-gutter-md flex items-center justify-center gap-gutter-sm">
+                                <span class="h-px w-8 sm:w-12 bg-zari-gold"></span>
+                                <span class="font-label text-label-sm text-light-tertiary uppercase tracking-widest"
+                                    data-design-text-token="label-sm" data-i18n="hero.frameBadge">Radhe Krishna · Mor
+                                    Pankh</span>
+                                <span class="h-px w-8 sm:w-12 bg-zari-gold"></span>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OUR STORY SECTION (Doctors + Peacock & Red Dupatta Motif) -->
+            <section id="story"
+                class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-gutter-xl lg:py-section">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+                    <!-- <div class="order-2 lg:order-1 lg:col-span-5 flex flex-col gap-gutter-md">
+                        <div
+                            class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest p-gutter-sm lg:p-gutter-md">
+                            <img src="https://lh3.googleusercontent.com/aida/ALJJyrABAK5LtLzIKv7sh2alfpVblRlfogA3ns-bMu-DK4OOoEJmXlA-C6OD1o3mbitAqqCaNXRKBrqFCJZ1RJVUdnZhmJYj2hCtYiLHu4vK2gDp2vLLzDNFfUEdbgU_HjwyGgxlICUudZ_IUHAekDBsrmnNtoFYckUoH2xsboiajcNmayTr2XDZzwhNdHkt9DxJs9DRWBYieiWor907mKMiNDIMYY0y1zKJ9V-2WUY0GeEoHCsiaw5ag2ccY6ROqw_qYh4"
+                                alt="Peacock feather resting on a crimson-red silk bridal dupatta with rani-pink zari embroidery"
+                                class="w-full aspect-video object-cover rounded-md">
+                        </div>
+                        <div
+                            class="rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md lg:p-gutter-lg flex items-center gap-gutter-md">
+                            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBK3_MInES4ZVd2o2iGowNJjZ8-NIctsqrHf2RnDxI_ALCbmKs8tGmjehkQPRc1RAVGWYOudkAThxn5hp1_4qoPxZMrYBifrcTaZYneqpC9ECWx0kyckz94UuY29fdOeR5fiP1WNrQp9n96wxTLDJHwAsgjt-WTCIarR25OTrYb0FZlawwraJ44bRQyMiWbH-irOnukVbuYvf3VMiniZfTwTSeZMI7z8zLPbc1RDhYK99wSVMs6Tk8iC--HRo8s"
+                                alt="Stethoscope heart and lotus wedding crest"
+                                class="w-16 h-16 lg:w-20 lg:h-20 rounded-full object-cover border border-zari-gold shrink-0">
+                            <div class="flex flex-col gap-gutter-xs">
+                                <span class="font-title text-title-md text-light-primary"
+                                    data-design-text-token="title-md" data-i18n="story.crestTitle">Two Healers, One
+                                    Heartbeat</span>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                                    data-design-text-token="body-md" data-i18n="story.crestBody">
+                                    Dr. Pragya (MD, Pathology) &amp; Dr. Shubham (MS, General) met during 2 AM
+                                    hospital rounds—and never stopped checking each other&#39;s pulse.
+                                </p>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <div class="order-1 lg:order-2 lg:col-span-7 flex flex-col gap-gutter-md lg:gap-gutter-lg">
+                        <div class="flex flex-col gap-gutter-xs text-center lg:text-left">
+                            <span class="font-mono text-mono-md text-light-secondary uppercase"
+                                data-design-text-token="mono-md" data-i18n="story.eyebrow">From Residency Rounds to
+                                Sacred Vows</span>
+                            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance"
+                                data-design-text-token="display-md" data-i18n="story.title">
+                                Prescribed for a Lifetime
+                            </h2>
+                        </div>
+
+                        <!-- Subtle Heartbeat SVG Divider -->
+                        <div aria-hidden="true"
+                            class="flex items-center justify-center lg:justify-start gap-gutter-sm text-light-primary">
+                            <svg width="180" height="24" viewBox="0 0 180 24" fill="none">
+                                <path d="M0 12H54L62 4L70 20L78 8L84 12H180" stroke="#B81457" stroke-width="1.8"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                <circle cx="84" cy="12" r="3" fill="#D4AF37"></circle>
+                            </svg>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md lg:gap-gutter-lg">
+                            <article
+                                class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-sm">
+                                <div class="flex items-center gap-gutter-sm text-light-primary">
+                                    <span class="material-symbols-outlined" aria-hidden="true">stethoscope</span>
+                                    <h3 class="font-headline text-headline-md text-light-on-surface"
+                                        data-design-text-token="headline-md" data-i18n="story.brideTitle">The Bride</h3>
+                                </div>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                                    data-design-text-token="body-md" data-i18n-html="story.brideBody">
+                                    <strong>Dr. Pragya Agarwal</strong>, daughter of Dr. Babita &amp; Dr. Rajesh Agarwal
+                                </p>
+                            </article>
+
+                            <article
+                                class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-sm">
+                                <div class="flex items-center gap-gutter-sm text-peacock-teal">
+                                    <span class="material-symbols-outlined" aria-hidden="true">cardiology</span>
+                                    <h3 class="font-headline text-headline-md text-light-on-surface"
+                                        data-design-text-token="headline-md" data-i18n="story.groomTitle">The Groom</h3>
+                                </div>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                                    data-design-text-token="body-md" data-i18n-html="story.groomBody">
+                                    <strong>Dr. Shubham Singhal</strong> is an general surgeon with a steady hand. Son
+                                    of Smt. Rekha &amp; Dr. Suresh Singhal.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CEREMONIES SCHEDULE SECTION (Haldi, Mehendi, Sangeet, Pheras — No Details or Attire) -->
+            <section id="schedule"
+                class="bg-light-surface border-y border-light-outline-variant py-gutter-xl lg:py-section relative overflow-hidden">
+                <!-- Decorative Butterfly -->
+                <div aria-hidden="true"
+                    class="pointer-events-none absolute top-6 right-4 lg:top-10 lg:right-12 butterfly-b opacity-85">
+                    <svg width="32" height="26" viewBox="0 0 34 28" fill="none" class="w-6 h-5 lg:w-8 lg:h-[26px]">
+                        <g class="wing-left">
+                            <path d="M16 14C10 4 2 2 2 10C2 15 9 17 16 15Z" fill="#B42733"></path>
+                            <path d="M16 15C10 17 5 22 8 25C11 27 15 21 16 16Z" fill="#F8B4A0"></path>
+                        </g>
+                        <g class="wing-right">
+                            <path d="M18 14C24 4 32 2 32 10C32 15 25 17 18 15Z" fill="#B42733"></path>
+                            <path d="M18 15C24 17 29 22 26 25C23 27 19 21 18 16Z" fill="#F8B4A0"></path>
+                        </g>
+                        <rect x="16.2" y="9" width="1.6" height="11" rx="0.8" fill="#26181B"></rect>
+                    </svg>
+                </div>
+
+                <div
+                    class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-lg lg:gap-gutter-xl relative z-10">
+                    <div class="flex flex-col items-center text-center gap-gutter-xs max-w-2xl mx-auto">
+                        <span class="font-mono text-mono-md text-light-secondary uppercase"
+                            data-design-text-token="mono-md" data-i18n="schedule.eyebrow">Shubh Karyakram · 15–16 Feb
+                            2027</span>
+                        <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance"
+                            data-design-text-token="display-md" data-i18n="schedule.title">
+                            Wedding Ceremonies
+                        </h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md lg:gap-gutter-lg items-stretch">
+                        <!-- 1. Haldi -->
+                        <!-- COMPONENT: card-elevated -->
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs">
+                                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                                    <span class="font-mono text-mono-md text-light-secondary tabular-nums"
+                                        data-design-text-token="mono-md" data-i18n="schedule.haldiTime">15 Feb 2027 ·
+                                        10:30
+                                        AM</span>
+                                    <span
+                                        class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+                                        data-design-text-token="label-sm" data-i18n="schedule.haldiPlace">Marigold
+                                        Courtyard</span>
+                                </div>
+                                <h3 class="font-headline text-headline-md text-light-on-surface"
+                                    data-design-text-token="headline-md" data-i18n="schedule.haldiTitle">Haldi &amp;
+                                    Choora
+                                </h3>
+                            </div>
+                            <img src="assets/haldi.jpeg" alt="Haldi &amp; Choora ceremony"
+                                class="w-full aspect-[16/9] object-cover rounded-md border border-light-outline-variant">
+                        </article>
+
+                        <!-- 2. Mehendi -->
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs">
+                                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                                    <span class="font-mono text-mono-md text-light-secondary tabular-nums"
+                                        data-design-text-token="mono-md" data-i18n="schedule.mehendiTime">15 Feb 2027 ·
+                                        3:30
+                                        PM</span>
+                                    <span
+                                        class="px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                        data-design-text-token="label-sm" data-i18n="schedule.mehendiPlace">Peacock
+                                        Pavilion</span>
+                                </div>
+                                <h3 class="font-headline text-headline-md text-light-on-surface"
+                                    data-design-text-token="headline-md" data-i18n="schedule.mehendiTitle">Mehendi</h3>
+                            </div>
+                            <img src="assets/mehendi.jpg" alt="Mehendi ceremony"
+                                class="w-full aspect-[16/9] object-cover rounded-md border border-light-outline-variant">
+                        </article>
+
+                        <!-- 3. Sangeet -->
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs">
+                                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                                    <span class="font-mono text-mono-md text-light-secondary tabular-nums"
+                                        data-design-text-token="mono-md" data-i18n="schedule.sangeetTime">15 Feb 2027 ·
+                                        7:30
+                                        PM</span>
+                                    <span
+                                        class="px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                        data-design-text-token="label-sm" data-i18n="schedule.sangeetPlace">Sheesh Mahal
+                                        Lawn</span>
+                                </div>
+                                <h3 class="font-headline text-headline-md text-light-on-surface"
+                                    data-design-text-token="headline-md" data-i18n="schedule.sangeetTitle">Sangeet
+                                    Sandhya
+                                </h3>
+                            </div>
+                            <img src="assets/sangeet.jpeg" alt="Sangeet Sandhya ceremony"
+                                class="w-full aspect-[16/9] object-cover rounded-md border border-light-outline-variant">
+                        </article>
+
+                        <!-- 4. Pheras -->
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="h-full rounded-lg bg-light-surface-container-lowest border-2 border-zari-gold p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs">
+                                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                                    <span class="font-mono text-mono-md text-light-tertiary tabular-nums"
+                                        data-design-text-token="mono-md" data-i18n="schedule.pherasTime">16 Feb 2027 ·
+                                        6:30
+                                        PM</span>
+                                    <span
+                                        class="px-3 py-1 rounded-full bg-dupatta-red text-light-on-tertiary font-label text-label-sm"
+                                        data-design-text-token="label-sm" data-i18n="schedule.pherasPlace">Sacred
+                                        Mandap</span>
+                                </div>
+                                <h3 class="font-headline text-headline-md text-light-on-surface"
+                                    data-design-text-token="headline-md" data-i18n="schedule.pherasTitle">Baraat &amp;
+                                    Shubh
+                                    Pheras</h3>
+                            </div>
+                            <img src="assets/baraat.jpeg" alt="Baraat &amp; Shubh Pheras ceremony"
+                                class="w-full aspect-[16/9] object-cover rounded-md border border-zari-gold/70">
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VENUE & TRAVEL SECTION -->
+            <section id="venue"
+                class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-gutter-xl lg:py-section">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+                    <div class="lg:col-span-6">
+                        <div
+                            class="rounded-lg overflow-hidden border border-zari-gold bg-light-surface-container-lowest p-1.5 sm:p-gutter-sm">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQUB8fp21OqMJ6pNTPuYAPMTaV6ZCFEHfdGHN0Sjts4KNovnlpdNCfsW53&s=10"
+                                alt="Rajasthani sandstone heritage palace courtyard in Alwar lit with marigold garlands and lanterns"
+                                class="w-full aspect-video object-cover rounded-md">
+                        </div>
+                    </div>
+
+                    <div
+                        class="lg:col-span-6 flex flex-col gap-gutter-md text-center lg:text-left items-center lg:items-start">
+                        <span class="font-mono text-mono-md text-light-secondary uppercase"
+                            data-design-text-token="mono-md" data-i18n="venue.eyebrow">Destination · Alwar,
+                            Rajasthan</span>
+                        <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance"
+                            data-design-text-token="display-md" data-i18n="venue.title">
+                            Neemrana Heritage Courtyard
+                        </h2>
+                        <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty"
+                            data-design-text-token="body-lg" data-i18n="venue.desc">
+                            Nestled against the Aravalli hills in Alwar, our wedding venue blends Rajasthani jharokha
+                            architecture with open marigold-draped lawns.
+                        </p>
+
+                        <div class="w-full grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs text-left">
+                            <div
+                                class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                                <span class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md" data-i18n="venue.railTitle">By Rail</span>
+                                <span class="font-body text-body-md text-light-on-surface-variant"
+                                    data-design-text-token="body-md" data-i18n="venue.railDesc">20 mins from Alwar
+                                    Junction (Shatabdi &amp; Vande
+                                    Bharat stop)</span>
+                            </div>
+                            <div
+                                class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                                <span class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md" data-i18n="venue.roadTitle">By Road / Air</span>
+                                <span class="font-body text-body-md text-light-on-surface-variant"
+                                    data-design-text-token="body-md" data-i18n="venue.roadDesc">2.5 hrs via Delhi–Mumbai
+                                    Expressway from IGI
+                                    Airport</span>
+                            </div>
+                        </div>
+
+                        <div class="w-full sm:w-auto pt-gutter-xs">
+                            <!-- COMPONENT: button-with-icon -->
+                            <a href="https://maps.google.com/?q=Alwar,Rajasthan,India" target="_blank"
+                                rel="noopener noreferrer" data-component-id="button-with-icon"
+                                data-component-type="button" data-component-variant="with-icon"
+                                class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95">
+                                <span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">location_on</span>
+                                <span data-design-text-token="label-lg" data-i18n="venue.mapsCta">Open in Google
+                                    Maps</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WARM INVITATION MESSAGE SECTION -->
+            <section
+                class="bg-light-surface-container-low border-t border-light-outline-variant py-gutter-xl lg:py-section">
+                <div class="max-w-3xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+                    <div
+                        class="rounded-xl bg-light-surface-container-lowest border border-zari-gold p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col items-center text-center gap-gutter-sm md:gap-gutter-md">
+                        <span class="material-symbols-outlined text-light-primary text-headline-lg md:text-display-md"
+                            aria-hidden="true">favorite</span>
+                        <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance"
+                            data-design-text-token="display-md" data-i18n="invite.title">
+                            We Wish to See You There
+                        </h2>
+                        <p id="invite-personal-message"
+                            class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty"
+                            data-design-text-token="body-lg">
+                            Your presence and blessings mean the world to us as we begin this sacred chapter together.
+                            We warmly wish to see you and your family in Alwar on 15–16 February 2027 to celebrate with
+                            joy, music, and love.
+                        </p>
+                        <span class="font-mono text-mono-md text-light-secondary uppercase"
+                            data-design-text-token="mono-md" data-i18n="invite.families">With Warmth · Sharma &amp;
+                            Verma Families</span>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-light-surface border-t border-light-outline-variant pt-gutter-lg md:pt-gutter-xl">
+            <div
+                class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-sm md:gap-gutter-md text-center md:text-left">
+                <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary" aria-hidden="true">spa</span>
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md"
+                        data-i18n="footer.brand">Shubh Vivah · Dr. Pragya &amp; Dr. Shubham</span>
+                </div>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"
+                    data-i18n="footer.sub">With love from Sharma &amp; Verma Families · Alwar, Rajasthan</span>
+            </div>
+            <div class="w-full h-1.5 bg-dupatta-red mt-gutter-lg"></div>
+        </footer>
+
+    </div>
+
+    <!-- Global Cursor-Following Butterflies Overlay (Above All DOM Elements) -->
+    <div id="cursor-butterflies" aria-hidden="true" class="pointer-events-none fixed inset-0 z-50 overflow-hidden">
+    </div>
+
+    <script>
+        (() => {
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+            const container = document.getElementById('cursor-butterflies');
+            if (!container) return;
+
+            const palettes = [
+                { upper: '#B81457', lower: '#D4AF37', body: '#26181B', size: 32, speed: 0.008, flap: 420 },
+                { upper: '#0F6D6E', lower: '#F8B4A0', body: '#26181B', size: 28, speed: 0.0065, flap: 470 },
+                { upper: '#D4AF37', lower: '#B42733', body: '#26181B', size: 26, speed: 0.005, flap: 440 },
+                { upper: '#900041', lower: '#FEC665', body: '#26181B', size: 30, speed: 0.007, flap: 500 },
+                { upper: '#1A9394', lower: '#FFCCD6', body: '#26181B', size: 24, speed: 0.0042, flap: 390 },
+                { upper: '#B42733', lower: '#FFB1C2', body: '#26181B', size: 29, speed: 0.0055, flap: 480 },
+                { upper: '#F5BD5D', lower: '#0F6D6E', body: '#26181B', size: 25, speed: 0.0035, flap: 450 },
+            ];
+
+            const vw = () => window.innerWidth;
+            const vh = () => window.innerHeight;
+
+            let targetX = vw() * 0.5;
+            let targetY = vh() * 0.35;
+            let hasPointerMoved = false;
+
+            window.addEventListener('pointermove', (e) => {
+                targetX = e.clientX;
+                targetY = e.clientY;
+                hasPointerMoved = true;
+            }, { passive: true });
+
+            window.addEventListener('touchstart', (e) => {
+                if (e.touches && e.touches[0]) {
+                    targetX = e.touches[0].clientX;
+                    targetY = e.touches[0].clientY;
+                    hasPointerMoved = true;
+                }
+            }, { passive: true });
+
+            const butterflies = palettes.map((p, i) => {
+                const el = document.createElement('div');
+                el.className = 'cursor-butterfly opacity-90';
+                const height = Math.round(p.size * (28 / 34));
+                el.innerHTML = `
+                    <svg width="${p.size}" height="${height}" viewBox="0 0 34 28" fill="none">
+                        <g class="wing-left" style="animation-duration:${p.flap}ms">
+                            <path d="M16 14C10 4 2 2 2 10C2 15 9 17 16 15Z" fill="${p.upper}"></path>
+                            <path d="M16 15C10 17 5 22 8 25C11 27 15 21 16 16Z" fill="${p.lower}" opacity="0.9"></path>
+                        </g>
+                        <g class="wing-right" style="animation-duration:${p.flap}ms">
+                            <path d="M18 14C24 4 32 2 32 10C32 15 25 17 18 15Z" fill="${p.upper}"></path>
+                            <path d="M18 15C24 17 29 22 26 25C23 27 19 21 18 16Z" fill="${p.lower}" opacity="0.9"></path>
+                        </g>
+                        <rect x="16.2" y="9" width="1.6" height="11" rx="0.8" fill="${p.body}"></rect>
+                    </svg>
+                `;
+                container.appendChild(el);
+
+                const startX = vw() * (0.15 + ((i * 0.13) % 0.7));
+                const startY = vh() * (0.15 + ((i * 0.19) % 0.65));
+
+                return {
+                    el,
+                    x: startX,
+                    y: startY,
+                    angle: 0,
+                    speed: p.speed,
+                    halfW: p.size / 2,
+                    halfH: height / 2,
+                    orbitR: 28 + i * 16,
+                    orbitSpeed: 0.0004 + i * 0.0001,
+                    phase: i * 1.35,
+                };
+            });
+
+            function animate(now) {
+                if (!hasPointerMoved) {
+                    targetX = vw() * 0.5 + Math.cos(now * 0.0004) * (vw() * 0.18);
+                    targetY = vh() * 0.4 + Math.sin(now * 0.0006) * (vh() * 0.15);
+                }
+
+                for (const b of butterflies) {
+                    const goalX = targetX + Math.cos(now * b.orbitSpeed + b.phase) * b.orbitR;
+                    const goalY = targetY + Math.sin(now * b.orbitSpeed * 1.3 + b.phase) * (b.orbitR * 0.72);
+
+                    const dx = (goalX - b.x) * b.speed;
+                    const dy = (goalY - b.y) * b.speed;
+
+                    b.x += dx;
+                    b.y += dy;
+
+                    if (Math.abs(dx) + Math.abs(dy) > 0.02) {
+                        const targetAngle = Math.atan2(dy, dx) * (180 / Math.PI) + 90;
+                        let diff = ((targetAngle - b.angle + 540) % 360) - 180;
+                        b.angle += diff * 0.04;
+                    }
+
+                    b.el.style.transform = `translate3d(${(b.x - b.halfW).toFixed(1)}px, ${(b.y - b.halfH).toFixed(1)}px, 0) rotate(${b.angle.toFixed(1)}deg)`;
+                }
+
+                requestAnimationFrame(animate);
+            }
+
+            requestAnimationFrame(animate);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const translations = {
+                en: {
+                    pageTitle: 'Dr. Pragya Agarwal & Dr. Shubham Singhal — Shubh Vivah | 16 Feb 2027, Alwar',
+                    'hero.badge': 'Shree Ganeshaya Namah · Radha-Krishna Blessings',
+                    'hero.subtitle': 'Together with their families, two healers begin a sacred lifelong journey',
+                    'hero.title': 'Dr. Pragya <span class="text-zari-gold italic">&amp;</span> Dr. Shubham',
+                    'hero.desc': 'Join us in the royal sandstone courtyards of Alwar, Rajasthan as we celebrate four auspicious rituals of love, music, and sacred vows.',
+                    'hero.dateLabel': 'Wedding Date',
+                    'hero.dateValue': '16 Feb 2027',
+                    'hero.muhuratLabel': 'Shubh Muhurat',
+                    'hero.muhuratValue': '7:30 PM IST',
+                    'hero.cityLabel': 'Celebration City',
+                    'hero.cityValue': 'Alwar, RJ',
+                    'hero.ctaPrimary': 'View Ceremonies',
+                    'hero.ctaSecondary': 'View Venue',
+                    'hero.frameBadge': 'Radhe Krishna · Mor Pankh',
+                    'story.crestTitle': 'Two Healers, One Heartbeat',
+                    'story.crestBody': "Dr. Pragya (MD, Pathology) & Dr. Shubham (MS, General) met during 2 AM hospital rounds—and never stopped checking each other's pulse.",
+                    'story.eyebrow': 'From Residency Rounds to Sacred Vows',
+                    'story.title': 'Prescribed for a Lifetime',
+                    'story.brideTitle': 'The Bride',
+                    'story.brideBody': '<strong>Dr. Pragya Sharma</strong> brings gentle calm to the pediatric ward by day and classical kathak grace by evening. Daughter of Smt. Sunita &amp; Shri Vinod Sharma.',
+                    'story.groomTitle': 'The Groom',
+                    'story.groomBody': '<strong>Dr. Shubham Singhal</strong> is an orthopedic surgeon with a steady hand and an endless love for Rajasthani folk music. Son of Smt. Rekha &amp; Dr. Suresh Verma.',
+                    'photos.eyebrow': 'Our Moments',
+                    'photos.p1Label': 'Photo 1',
+                    'photos.p1Desc': 'Engagement Portrait',
+                    'photos.p2Label': 'Photo 2',
+                    'photos.p2Desc': 'Together in White Coats',
+                    'photos.p3Label': 'Photo 3',
+                    'photos.p3Desc': 'Family Celebration',
+                    'schedule.eyebrow': 'Shubh Karyakram · 15–16 Feb 2027',
+                    'schedule.title': 'Wedding Ceremonies',
+                    'schedule.haldiTime': '15 Feb 2027 · 10:30 AM',
+                    'schedule.haldiPlace': 'Marigold Courtyard',
+                    'schedule.haldiTitle': 'Haldi & Choora',
+                    'schedule.mehendiTime': '15 Feb 2027 · 3:30 PM',
+                    'schedule.mehendiPlace': 'Peacock Pavilion',
+                    'schedule.mehendiTitle': 'Mehendi',
+                    'schedule.sangeetTime': '15 Feb 2027 · 7:30 PM',
+                    'schedule.sangeetPlace': 'Sheesh Mahal Lawn',
+                    'schedule.sangeetTitle': 'Sangeet Sandhya',
+                    'schedule.pherasTime': '16 Feb 2027 · 6:30 PM',
+                    'schedule.pherasPlace': 'Sacred Mandap',
+                    'schedule.pherasTitle': 'Baraat & Shubh Pheras',
+                    'venue.eyebrow': 'Destination · Alwar, Rajasthan',
+                    'venue.title': 'Neemrana Heritage Courtyard',
+                    'venue.desc': 'Nestled against the Aravalli hills in Alwar, our wedding venue blends Rajasthani jharokha architecture with open marigold-draped lawns.',
+                    'venue.railTitle': 'By Rail',
+                    'venue.railDesc': '20 mins from Alwar Junction (Shatabdi & Vande Bharat stop)',
+                    'venue.roadTitle': 'By Road / Air',
+                    'venue.roadDesc': '2.5 hrs via Delhi–Mumbai Expressway from IGI Airport',
+                    'venue.mapsCta': 'Open in Google Maps',
+                    'invite.title': 'We Wish to See You There',
+                    'invite.families': 'With Warmth · Sharma & Verma Families',
+                    'footer.brand': 'Shubh Vivah · Dr. Pragya & Dr. Shubham',
+                    'footer.sub': 'With love from Sharma & Verma Families · Alwar, Rajasthan',
+                },
+                hi: {
+                    pageTitle: 'डॉ. प्रज्ञा अग्रवाल एवं डॉ. शुभम सिंघल — शुभ विवाह | 16 फरवरी 2027, अलवर',
+                    'hero.badge': 'श्री गणेशाय नमः · राधा-कृष्ण आशीर्वाद',
+                    'hero.subtitle': 'अपने परिवारों के स्नेह और आशीर्वाद के साथ, दो चिकित्सक जीवन के एक पावन सफर की शुरुआत कर रहे हैं',
+                    'hero.title': 'डॉ. प्रज्ञा <span class="text-zari-gold italic">एवं</span> डॉ. शुभम',
+                    'hero.desc': 'अलवर, राजस्थान के शाही बलुआ पत्थर के आँगन में प्रेम, संगीत और पावन वचनों के चार मांगलिक संस्कारों का उत्सव मनाने के लिए हमारे साथ पधारें।',
+                    'hero.dateLabel': 'विवाह तिथि',
+                    'hero.dateValue': '16 फरवरी 2027',
+                    'hero.muhuratLabel': 'शुभ मुहूर्त',
+                    'hero.muhuratValue': 'रात्रि 7:30 बजे',
+                    'hero.cityLabel': 'उत्सव स्थल',
+                    'hero.cityValue': 'अलवर, राजस्थान',
+                    'hero.ctaPrimary': 'समारोह देखें',
+                    'hero.ctaSecondary': 'विवाह स्थल देखें',
+                    'hero.frameBadge': 'राधे कृष्ण · मोर पंख',
+                    'story.crestTitle': 'दो चिकित्सक, एक धड़कन',
+                    'story.crestBody': 'अस्पताल के रात्रि राउंड्स के दौरान हुई मुलाकात ने इन दो दिलों को हमेशा के लिए एक-दूसरे की धड़कन से जोड़ दिया।',
+                    'story.eyebrow': 'अस्पताल के राउंड्स से पावन फेरों तक',
+                    'story.title': 'जीवनभर का साथ',
+                    'story.brideTitle': 'वधू',
+                    'story.brideBody': '<strong>डॉ. प्रज्ञा</strong> अपने स्नेह और समर्पण से हर जीवन में मुस्कान बिखेरती हैं और शास्त्रीय कला से गहरा लगाव रखती हैं।',
+                    'story.groomTitle': 'वर',
+                    'story.groomBody': '<strong>डॉ. शुभम</strong> अपने शांत स्वभाव, कुशल चिकित्सा सेवा और राजस्थानी लोक संगीत के प्रति असीम प्रेम के लिए जाने जाते हैं।',
+                    'photos.eyebrow': 'हमारे अनमोल पल',
+                    'photos.title': 'यादगार झलकियाँ',
+                    'photos.p1Label': 'फ़ोटो 1',
+                    'photos.p1Desc': 'सगाई की तस्वीर',
+                    'photos.p2Label': 'फ़ोटो 2',
+                    'photos.p2Desc': 'सफेद कोट में साथ',
+                    'photos.p3Label': 'फ़ोटो 3',
+                    'photos.p3Desc': 'पारिवारिक उत्सव',
+                    'schedule.eyebrow': 'शुभ कार्यक्रम · 15–16 फरवरी 2027',
+                    'schedule.title': 'विवाह समारोह',
+                    'schedule.haldiTime': '15 फरवरी 2027 · प्रातः 10:30',
+                    'schedule.haldiPlace': 'गेंदा प्रांगण',
+                    'schedule.haldiTitle': 'हल्दी एवं चूड़ा',
+                    'schedule.mehendiTime': '15 फरवरी 2027 · दोपहर 3:30',
+                    'schedule.mehendiPlace': 'मयूर मंडप',
+                    'schedule.mehendiTitle': 'मेहंदी',
+                    'schedule.sangeetTime': '15 फरवरी 2027 · सायं 7:30',
+                    'schedule.sangeetPlace': 'शीश महल लॉन',
+                    'schedule.sangeetTitle': 'संगीत संध्या',
+                    'schedule.pherasTime': '16 फरवरी 2027 · सायं 6:30',
+                    'schedule.pherasPlace': 'पावन मंडप',
+                    'schedule.pherasTitle': 'बारात एवं शुभ फेरे',
+                    'venue.eyebrow': 'विवाह स्थल · अलवर, राजस्थान',
+                    'venue.title': 'नीमराना हेरिटेज कोर्टयार्ड',
+                    'venue.desc': 'अलवर में अरावली की पहाड़ियों की गोद में बसा हमारा विवाह स्थल राजस्थानी झरोखा वास्तुकला और गेंदे के फूलों से सजे खुले लॉन का अद्भुत संगम है।',
+                    'venue.railTitle': 'रेल मार्ग द्वारा',
+                    'venue.railDesc': 'अलवर जंक्शन से 20 मिनट (शताब्दी एवं वंदे भारत ठहराव)',
+                    'venue.roadTitle': 'सड़क / वायु मार्ग द्वारा',
+                    'venue.roadDesc': 'दिल्ली आईजीआई एयरपोर्ट से दिल्ली–मुंबई एक्सप्रेसवे द्वारा 2.5 घंटे',
+                    'venue.mapsCta': 'गूगल मैप्स में देखें',
+                    'invite.title': 'आपके स्नेहिल आगमन की प्रतीक्षा',
+                    'invite.families': 'स्नेह सहित · शर्मा एवं वर्मा परिवार',
+                    'footer.brand': 'शुभ विवाह · डॉ. प्रज्ञा एवं डॉ. शुभम',
+                    'footer.sub': 'शर्मा एवं वर्मा परिवार की ओर से सस्नेह · अलवर, राजस्थान',
+                },
+            };
+
+            const params = new URLSearchParams(window.location.search);
+            const hindiParam = params.get('hindi');
+            const isHindiInitial = params.has('hindi') && hindiParam !== 'false' && hindiParam !== '0';
+            const guestName = (params.get('name') || '').trim();
+
+            let currentLang = isHindiInitial ? 'hi' : 'en';
+
+            const langSwitch = document.getElementById('lang-switch');
+            const langPill = document.getElementById('lang-pill');
+            const langLabelEn = document.getElementById('lang-label-en');
+            const langLabelHi = document.getElementById('lang-label-hi');
+            const heroGreetingEl = document.getElementById('hero-personal-greeting');
+            const inviteMessageEl = document.getElementById('invite-personal-message');
+
+            function updateGreeting(lang) {
+                if (heroGreetingEl) {
+                    if (guestName) {
+                        heroGreetingEl.textContent = lang === 'hi' ? `प्रिय ${guestName},` : `Dear ${guestName},`;
+                        heroGreetingEl.classList.remove('hidden');
+                    } else {
+                        heroGreetingEl.textContent = '';
+                        heroGreetingEl.classList.add('hidden');
+                    }
+                }
+
+                if (inviteMessageEl) {
+                    if (lang === 'hi') {
+                        inviteMessageEl.textContent = guestName
+                            ? `प्रिय ${guestName}, जीवन के इस पावन अध्याय की शुरुआत में आपकी उपस्थिति और आशीर्वाद हमारे लिए अत्यंत अमूल्य हैं। हम आपको और आपके परिवार को 15–16 फरवरी 2027 को अलवर में प्रेम, संगीत और आनंद के साथ इस उत्सव में शामिल होने के लिए सादर आमंत्रित करते हैं।`
+                            : 'जीवन के इस पावन अध्याय की शुरुआत में आपकी उपस्थिति और आशीर्वाद हमारे लिए अत्यंत अमूल्य हैं। हम आपको और आपके परिवार को 15–16 फरवरी 2027 को अलवर में प्रेम, संगीत और आनंद के साथ इस उत्सव में शामिल होने के लिए सादर आमंत्रित करते हैं।';
+                    } else {
+                        inviteMessageEl.textContent = guestName
+                            ? `Dear ${guestName}, your presence and blessings mean the world to us as we begin this sacred chapter together. We warmly wish to see you and your family in Alwar on 15–16 February 2027 to celebrate with joy, music, and love.`
+                            : 'Your presence and blessings mean the world to us as we begin this sacred chapter together. We warmly wish to see you and your family in Alwar on 15–16 February 2027 to celebrate with joy, music, and love.';
+                    }
+                }
+            }
+
+            function applyLanguage(lang, syncUrl = false) {
+                currentLang = lang === 'hi' ? 'hi' : 'en';
+                const dict = translations[currentLang];
+
+                document.documentElement.lang = currentLang;
+                document.title = dict.pageTitle;
+
+                document.querySelectorAll('[data-i18n]').forEach((el) => {
+                    const key = el.getAttribute('data-i18n');
+                    if (key && dict[key] !== undefined) {
+                        el.textContent = dict[key];
+                    }
+                });
+
+                document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+                    const key = el.getAttribute('data-i18n-html');
+                    if (key && dict[key] !== undefined) {
+                        el.innerHTML = dict[key];
+                    }
+                });
+
+                updateGreeting(currentLang);
+
+                if (langSwitch && langPill && langLabelEn && langLabelHi) {
+                    const isHi = currentLang === 'hi';
+                    langSwitch.setAttribute('aria-checked', String(isHi));
+                    langPill.style.transform = isHi ? 'translateX(100%)' : 'translateX(0%)';
+                    langLabelEn.classList.toggle('text-light-on-primary', !isHi);
+                    langLabelEn.classList.toggle('text-light-on-surface', isHi);
+                    langLabelHi.classList.toggle('text-light-on-primary', isHi);
+                    langLabelHi.classList.toggle('text-light-on-surface', !isHi);
+                }
+
+                if (syncUrl) {
+                    const nextUrl = new URL(window.location.href);
+                    if (currentLang === 'hi') {
+                        nextUrl.searchParams.set('hindi', 'true');
+                    } else {
+                        nextUrl.searchParams.delete('hindi');
+                    }
+                    window.history.replaceState({}, '', nextUrl.toString());
+                }
+            }
+
+            if (langSwitch) {
+                langSwitch.addEventListener('click', () => {
+                    applyLanguage(currentLang === 'en' ? 'hi' : 'en', true);
+                });
+            }
+
+            applyLanguage(currentLang, false);
+        })();
+    </script>
+
+    <script>
+        (function () {
+            const flowerSvg = `
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M12 12C15 6 22 6 22 12C22 16 17 18 12 12Z" fill="#C2185B" opacity="0.88"/>
+                    <path d="M12 12C6 15 6 22 12 22C16 22 18 17 12 12Z" fill="#5E2363" opacity="0.85"/>
+                    <path d="M12 12C6 9 6 2 12 2C16 2 18 7 12 12Z" fill="#D4AF37" opacity="0.9"/>
+                    <path d="M12 12C18 9 18 2 12 2" stroke="#6A0D25" stroke-width="1.2" opacity="0.6"/>
+                    <circle cx="12" cy="12" r="3.2" fill="#F5D061" stroke="#6A0D25" stroke-width="1"/>
+                    <path d="M22 6C26 5 29 8 28 11C25 11 23 9 22 6Z" fill="#D4AF37" opacity="0.75"/>
+                    <path d="M6 22C5 26 8 29 11 28C11 25 9 23 6 22Z" fill="#C2185B" opacity="0.75"/>
+                </svg>
+            `;
+
+            const cards = document.querySelectorAll(
+                '.bg-light-surface-container-lowest.rounded-lg, .bg-light-surface-container-lowest.rounded-xl, .bg-light-surface-container-lowest.rounded-md'
+            );
+
+            cards.forEach((card) => {
+                if (card.classList.contains('festive-card')) return;
+                card.classList.add('festive-card');
+
+                const lights = document.createElement('div');
+                lights.className = 'card-decor card-lights';
+                lights.setAttribute('aria-hidden', 'true');
+                const bulbCount = card.classList.contains('rounded-md') ? 5 : 9;
+                for (let i = 0; i < bulbCount; i++) {
+                    const bulb = document.createElement('span');
+                    bulb.className = 'card-light-bulb';
+                    lights.appendChild(bulb);
+                }
+
+                const flowerTL = document.createElement('div');
+                flowerTL.className = 'card-decor card-flower-tl';
+                flowerTL.setAttribute('aria-hidden', 'true');
+                flowerTL.innerHTML = flowerSvg;
+
+                const flowerBR = document.createElement('div');
+                flowerBR.className = 'card-decor card-flower-br';
+                flowerBR.setAttribute('aria-hidden', 'true');
+                flowerBR.innerHTML = flowerSvg;
+
+                card.appendChild(lights);
+                card.appendChild(flowerTL);
+                card.appendChild(flowerBR);
+            });
+        })();
+    </script>
+
+    <!-- Background Music -->
+    <div class="fixed bottom-4 right-4 z-40" style="display: none;">
+        <button id="music-toggle" type="button" aria-label="Toggle background music" aria-pressed="false"
+            class="inline-flex items-center gap-2 rounded-full bg-light-surface-container-lowest/95 backdrop-blur-md border border-zari-gold px-3.5 py-2 shadow-md hover:shadow-lg transition-shadow text-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="music-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">music_off</span>
+            <span id="music-label" class="font-label text-label-sm tracking-wide">Music Off</span>
+        </button>
+    </div>
+
+    <script>
+        (() => {
+            const audio = document.getElementById('bg-music');
+            const btn = document.getElementById('music-toggle');
+            const icon = document.getElementById('music-icon');
+            const label = document.getElementById('music-label');
+
+            if (!audio || !btn || !icon) return;
+
+            const VOLUME = 0.5;
+            // Removed 'pointerdown' so only completed gestures unlock audio
+            const GESTURES = ['click', 'pointerup', 'touchend', 'keydown'];
+            let userTurnedOff = false;
+
+            audio.volume = VOLUME;
+            audio.muted = false;
+
+            function updateUI() {
+                const playing = !audio.paused && !audio.muted;
+                btn.setAttribute('aria-pressed', String(playing));
+                icon.textContent = playing ? 'music_note' : 'music_off';
+                if (label) label.textContent = playing ? 'Music On' : 'Music Off';
+            }
+
+            async function startMusic() {
+                audio.volume = VOLUME;
+                audio.muted = false;
+                try {
+                    await audio.play();
+                    removeGestureListeners();
+                } catch (error) {
+                    // Expected on initial page load before first user click
+                }
+                updateUI();
+            }
+
+            function onFirstGesture(e) {
+                if (userTurnedOff || !audio.paused) {
+                    removeGestureListeners();
+                    return;
+                }
+                if (btn.contains(e.target)) return;
+                startMusic();
+            }
+
+            function addGestureListeners() {
+                GESTURES.forEach((type) =>
+                    document.addEventListener(type, onFirstGesture, { capture: true, passive: true }));
+            }
+
+            function removeGestureListeners() {
+                GESTURES.forEach((type) =>
+                    document.removeEventListener(type, onFirstGesture, { capture: true }));
+            }
+
+            btn.addEventListener('click', () => {
+                if (audio.paused || audio.muted) {
+                    userTurnedOff = false;
+                    startMusic();
+                } else {
+                    userTurnedOff = true;
+                    audio.pause();
+                    removeGestureListeners();
+                }
+            });
+
+            ['play', 'playing', 'pause', 'ended', 'volumechange'].forEach((type) =>
+                audio.addEventListener(type, updateUI));
+
+            updateUI();
+            addGestureListeners();
+            startMusic(); // Will succeed automatically only if browser MEI allows it
+        })();
+    </script>
+
+</body>
+
+</html>
