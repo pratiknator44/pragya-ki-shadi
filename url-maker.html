@@ -41,8 +41,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Lato:wght@400;700&family=Noto+Sans+Devanagari:wght@400;500;700&family=Spline+Sans+Mono:wght@400;500&display=swap"
         rel="stylesheet">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block"
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block"
         rel="stylesheet">
     <style>
         .material-symbols-outlined {
@@ -61,15 +60,16 @@
     <main class="flex-1 w-full max-w-xl mx-auto px-4 sm:px-6 py-6 sm:py-10">
         <div class="bg-light-surface-container-lowest border border-zari-gold rounded-2xl shadow-md overflow-hidden">
             <!-- 4:3 Cropped Header Image -->
-            <div class="w-full aspect-[4/3] overflow-hidden bg-light-surface-container border-b border-zari-gold/60">
+            <!-- <div class="w-full aspect-[4/3] overflow-hidden bg-light-surface-container border-b border-zari-gold/60">
                 <img src="./assets/header.jpeg"
                     alt="Dr. Pragya &amp; Dr. Shubham Wedding Invitation Header"
                     class="w-full h-full object-cover object-center">
-            </div>
+            </div> -->
 
             <div class="p-5 sm:p-7 flex flex-col gap-5">
                 <div class="text-center">
-                    <p class="font-mono text-xs uppercase tracking-widest text-light-secondary">Shubh Vivah · Link Generator</p>
+                    <p class="font-mono text-xs uppercase tracking-widest text-light-secondary">Shubh Vivah · Link
+                        Generator</p>
                     <h1 class="font-display text-3xl sm:text-4xl font-bold text-light-on-surface mt-1">
                         Invitation URL Maker
                     </h1>
@@ -118,7 +118,8 @@
                             <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span>
                         </a>
                     </div>
-                    <div id="processed-url" tabindex="0" role="textbox" aria-readonly="true" aria-label="Processed invitation URL"
+                    <div id="processed-url" tabindex="0" role="textbox" aria-readonly="true"
+                        aria-label="Processed invitation URL"
                         class="w-full rounded-xl border border-zari-gold/70 bg-light-surface-container-low px-3.5 py-3 font-mono text-xs sm:text-sm text-light-on-surface break-all select-all">
                     </div>
                 </div>
@@ -127,13 +128,15 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
                     <button id="hindi-toggle" type="button" aria-pressed="false"
                         class="inline-flex items-center justify-center gap-2 rounded-xl border border-zari-gold bg-light-surface-container-low px-4 py-3 text-sm font-bold text-light-on-surface transition-colors hover:bg-light-surface-container focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-                        <span id="hindi-icon" class="material-symbols-outlined text-lg" aria-hidden="true">translate</span>
+                        <span id="hindi-icon" class="material-symbols-outlined text-lg"
+                            aria-hidden="true">translate</span>
                         <span id="hindi-label">Convert to Hindi</span>
                     </button>
 
                     <button id="copy-btn" type="button"
                         class="inline-flex items-center justify-center gap-2 rounded-xl bg-light-primary px-4 py-3 text-sm font-bold text-light-on-primary shadow-sm transition-colors hover:bg-rani-pink focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
-                        <span id="copy-icon" class="material-symbols-outlined text-lg" aria-hidden="true">content_copy</span>
+                        <span id="copy-icon" class="material-symbols-outlined text-lg"
+                            aria-hidden="true">content_copy</span>
                         <span id="copy-label">Copy URL to Clipboard</span>
                     </button>
                 </div>
