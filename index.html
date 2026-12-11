@@ -1151,6 +1151,20 @@
             };
 
             const params = new URLSearchParams(window.location.search);
+            const themeParam = (params.get('theme') || '').trim().toLowerCase();
+            if (themeParam === 'gta') {
+                const targetUrl = new URL('gta6-pragya-shubham.html', window.location.href);
+                const name = (params.get('name') || '').trim();
+                const message = (params.get('message') || '').trim();
+                const hindi = params.get('hindi');
+                if (name) targetUrl.searchParams.set('name', name);
+                if (message) targetUrl.searchParams.set('message', message);
+                if (params.has('hindi') && hindi !== 'false' && hindi !== '0') {
+                    targetUrl.searchParams.set('hindi', hindi || 'true');
+                }
+                window.location.replace(targetUrl.toString());
+                return;
+            }
             const hindiParam = params.get('hindi');
             const isHindiInitial = params.has('hindi') && hindiParam !== 'false' && hindiParam !== '0';
             const guestName = (params.get('name') || '').trim();

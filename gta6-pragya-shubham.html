@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Pragya &amp; Dr. Shubham — Leonida Edition | 15–16 Feb 2027, Alwar</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dr. Pragya &amp; Dr. Shubham — Leonida Edition | 15–16 Feb 2027, Alwar">
+    <meta property="og:description"
+        content="You are invited to the wedding of Dr. Pragya Agarwal &amp; Dr. Shubham Singhal on 15–16 February 2027 at Golden Bagh, Alwar.">
+    <meta property="og:image" content="assets/gta6-header.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dr. Pragya &amp; Dr. Shubham — Leonida Edition | 15–16 Feb 2027, Alwar">
+    <meta name="twitter:description"
+        content="You are invited to the wedding of Dr. Pragya Agarwal &amp; Dr. Shubham Singhal on 15–16 February 2027 at Golden Bagh, Alwar.">
+    <meta name="twitter:image" content="assets/gta6-header.jpeg">
+
+    <audio id="bg-music" src="assets/flower-in-hurricane.mp3" loop preload="auto"></audio>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script>
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Primary Neon & Sunset Accents
+                        'hot-pink': '#FF2D95',
+                        'neon-magenta': '#D6337E',
+                        'flamingo-pink': '#FB84D0',
+                        'coral-pink': '#FF4F7A',
+                        'sunset-orange': '#FF7A2F',
+                        'tangerine': '#FF8A3D',
+                        'warm-peach': '#FF8A5B',
+                        // Dusk Purples & Blues
+                        'electric-violet': '#8B3DFF',
+                        'dusk-purple': '#7B3FB0',
+                        'soft-lilac': '#C3A6FF',
+                        'lagoon-aqua': '#2BC0C9',
+                        'pool-cyan': '#5CE1E6',
+                        'ocean-teal': '#00B5AD',
+                        'deep-bay': '#0F6B8A',
+                        // Backgrounds, Neutrals & Foliage
+                        'vice-navy': '#141B4D',
+                        'deep-charcoal': '#141018',
+                        'palm-green': '#1F8A5B',
+                        'stucco-white': '#FFFAF2',
+                    },
+                    fontFamily: {
+                        'display': ['"Bebas Neue"', '"Anton"', 'sans-serif'],
+                        'body': ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+                        'mono': ['"JetBrains Mono"', 'monospace'],
+                    },
+                },
+            },
+        };
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,500,0..1,0"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --hot-pink: #FF2D95;
+            --neon-magenta: #D6337E;
+            --flamingo-pink: #FB84D0;
+            --coral-pink: #FF4F7A;
+            --sunset-orange: #FF7A2F;
+            --tangerine: #FF8A3D;
+            --warm-peach: #FF8A5B;
+            --electric-violet: #8B3DFF;
+            --dusk-purple: #7B3FB0;
+            --soft-lilac: #C3A6FF;
+            --lagoon-aqua: #2BC0C9;
+            --pool-cyan: #5CE1E6;
+            --ocean-teal: #00B5AD;
+            --deep-bay: #0F6B8A;
+            --vice-navy: #141B4D;
+            --deep-charcoal: #141018;
+            --palm-green: #1F8A5B;
+            --stucco-white: #FFFAF2;
+        }
+
+        body {
+            background-color: var(--deep-charcoal);
+            color: var(--stucco-white);
+            overflow-x: hidden;
+        }
+
+        /* Leonida Sunset Sky Gradient */
+        .leonida-sky {
+            background: linear-gradient(180deg,
+                    #141B4D 0%,
+                    #3A206E 24%,
+                    #7B3FB0 46%,
+                    #D6337E 68%,
+                    #FF7A2F 88%,
+                    #FF8A5B 100%);
+        }
+
+        /* GTA VI Text Gradient */
+        .vice-gradient-text {
+            background: linear-gradient(95deg, #FFFAF2 0%, #FB84D0 38%, #FF7A2F 70%, #5CE1E6 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .neon-pink-glow {
+            box-shadow: 0 0 28px rgba(255, 45, 149, 0.35), 0 0 60px rgba(139, 61, 255, 0.2);
+        }
+
+        .neon-cyan-glow {
+            box-shadow: 0 0 28px rgba(92, 225, 230, 0.3), 0 0 60px rgba(0, 181, 173, 0.18);
+        }
+
+        /* Subtle scanline / film grain texture for modern GTA VI trailer vibe */
+        .leonida-grain::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 40;
+            opacity: 0.035;
+            background-image: radial-gradient(#FFFAF2 0.6px, transparent 0.6px);
+            background-size: 4px 4px;
+        }
+
+        /* Palm sway animation */
+        @keyframes palmSway {
+
+            0%,
+            100% {
+                transform: rotate(-1.5deg) translateY(0px);
+            }
+
+            50% {
+                transform: rotate(1.8deg) translateY(-2px);
+            }
+        }
+
+        .palm-sway {
+            transform-origin: bottom center;
+            animation: palmSway 7s ease-in-out infinite;
+        }
+
+        .palm-sway-reverse {
+            transform-origin: bottom center;
+            animation: palmSway 8.5s ease-in-out infinite reverse;
+        }
+
+        /* Ocean shimmer */
+        @keyframes waveFloat {
+
+            0%,
+            100% {
+                transform: translateX(0);
+                opacity: 0.7;
+            }
+
+            50% {
+                transform: translateX(12px);
+                opacity: 1;
+            }
+        }
+
+        .wave-shimmer {
+            animation: waveFloat 5s ease-in-out infinite;
+        }
+
+        /* Glass card */
+        .vice-glass {
+            background: rgba(20, 16, 24, 0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .vice-navy-glass {
+            background: rgba(20, 27, 77, 0.58);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        /* Gate transition */
+        #leonida-gate {
+            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.7s;
+        }
+
+        #leonida-gate.gate-hidden {
+            opacity: 0;
+            transform: scale(1.04);
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        /* Reveal on scroll */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal-item.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .palm-sway,
+            .palm-sway-reverse,
+            .wave-shimmer {
+                animation: none !important;
+            }
+
+            .reveal-item {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+
+        .material-symbols-outlined {
+            vertical-align: middle;
+        }
+    </style>
+</head>
+
+<body class="font-body antialiased selection:bg-hot-pink selection:text-stucco-white leonida-grain">
+
+    <!-- ========================================================= -->
+    <!-- CINEMATIC LEONIDA WELCOME GATE                            -->
+    <!-- ========================================================= -->
+    <div id="leonida-gate"
+        class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 leonida-sky overflow-hidden">
+        <!-- Ambient Neon Sun -->
+        <div class="absolute bottom-[-12%] left-1/2 -translate-x-1/2 w-[540px] h-[540px] sm:w-[760px] sm:h-[760px] rounded-full opacity-65 blur-2xl pointer-events-none"
+            style="background: radial-gradient(circle, #FF8A3D 0%, #FF4F7A 45%, #8B3DFF 75%, transparent 100%);"></div>
+
+        <!-- Gate Palm Silhouettes -->
+        <svg class="absolute bottom-0 left-0 w-44 sm:w-72 h-auto text-deep-charcoal/90 pointer-events-none palm-sway"
+            viewBox="0 0 260 320" fill="currentColor" aria-hidden="true">
+            <path d="M35 320 Q55 210 85 110 L96 113 Q72 215 62 320 Z" />
+            <path d="M90 112 Q40 70 5 100 Q45 95 85 118 Z" />
+            <path d="M90 112 Q55 45 20 45 Q65 65 88 115 Z" />
+            <path d="M92 110 Q95 35 135 20 Q112 65 95 112 Z" />
+            <path d="M94 114 Q150 55 210 75 Q150 85 96 118 Z" />
+            <path d="M95 118 Q165 105 225 145 Q155 125 94 122 Z" />
+            <path d="M88 118 Q40 130 12 175 Q52 145 88 124 Z" />
+        </svg>
+
+        <svg class="absolute bottom-0 right-0 w-44 sm:w-72 h-auto text-deep-charcoal/90 pointer-events-none palm-sway-reverse"
+            viewBox="0 0 260 320" fill="currentColor" aria-hidden="true">
+            <path d="M225 320 Q205 210 175 110 L164 113 Q188 215 198 320 Z" />
+            <path d="M170 112 Q220 70 255 100 Q215 95 175 118 Z" />
+            <path d="M170 112 Q205 45 240 45 Q195 65 172 115 Z" />
+            <path d="M168 110 Q165 35 125 20 Q148 65 165 112 Z" />
+            <path d="M166 114 Q110 55 50 75 Q110 85 164 118 Z" />
+            <path d="M165 118 Q95 105 35 145 Q105 125 166 122 Z" />
+            <path d="M172 118 Q220 130 248 175 Q208 145 172 124 Z" />
+        </svg>
+
+        <!-- Gate Card -->
+        <div
+            class="relative z-10 w-full max-w-lg rounded-3xl vice-glass border border-flamingo-pink/35 p-6 sm:p-10 text-center neon-pink-glow">
+            <div
+                class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-vice-navy/80 border border-pool-cyan/40 mb-5">
+                <span class="w-2 h-2 rounded-full bg-pool-cyan animate-pulse"></span>
+                <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-pool-cyan"
+                    data-i18n="gate.badge">State of Leonida · Wedding Special</span>
+            </div>
+
+            <div class="relative flex items-center justify-center mb-3">
+                <span
+                    class="font-display text-8xl sm:text-9xl tracking-wider text-hot-pink/20 select-none leading-none">VI</span>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                    <p id="gate-greeting"
+                        class="font-mono text-xs sm:text-sm uppercase tracking-[0.18em] text-pool-cyan font-semibold">
+                    </p>
+                    <h2 class="font-display text-4xl sm:text-5xl tracking-wide vice-gradient-text leading-none mt-1">
+                        PRAGYA &amp; SHUBHAM
+                    </h2>
+                </div>
+            </div>
+
+            <p id="gate-message"
+                class="text-sm sm:text-base text-stucco-white/85 max-w-md mx-auto leading-relaxed mb-7">
+                Welcome to the coast. You're invited to celebrate the wedding of Dr. Pragya &amp; Dr. Shubham in Alwar.
+            </p>
+
+            <button id="enter-btn" type="button"
+                class="group relative w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-display text-2xl tracking-wider text-stucco-white bg-gradient-to-r from-hot-pink via-neon-magenta to-sunset-orange shadow-lg hover:scale-[1.03] active:scale-95 transition-all duration-200 cursor-pointer">
+                <span class="material-symbols-outlined text-2xl">play_arrow</span>
+                <span id="enter-btn-label" data-i18n="gate.cta">ENTER CELEBRATION</span>
+            </button>
+
+            <p class="mt-4 font-mono text-[11px] text-soft-lilac/70 tracking-wider uppercase"
+                data-i18n="gate.audioHint">
+                Tap to unlock Leonida Radio &amp; Invitation
+            </p>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- STICKY TOP HUD NAVBAR                                     -->
+    <!-- ========================================================= -->
+    <header class="sticky top-0 z-30 vice-glass border-b border-soft-lilac/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+            <!-- Brand -->
+            <a href="#hero" class="flex items-center gap-2.5 group">
+                <div
+                    class="w-9 h-9 rounded-lg bg-gradient-to-br from-hot-pink via-electric-violet to-pool-cyan flex items-center justify-center font-display text-xl text-stucco-white tracking-wider shadow-md">
+                    VI
+                </div>
+                <div class="leading-tight">
+                    <span
+                        class="block font-display text-xl tracking-wider text-stucco-white group-hover:text-pool-cyan transition-colors">P
+                        &amp; S</span>
+                    <span class="block font-mono text-[10px] uppercase tracking-widest text-flamingo-pink">15–16 Feb
+                        2027</span>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <nav
+                class="hidden md:flex items-center gap-6 font-mono text-xs uppercase tracking-widest text-stucco-white/80">
+                <a href="#duo" class="hover:text-pool-cyan transition-colors" data-i18n="nav.duo">The Duo</a>
+                <a href="#missions" class="hover:text-hot-pink transition-colors" data-i18n="nav.missions">Lineup</a>
+                <a href="#location" class="hover:text-sunset-orange transition-colors"
+                    data-i18n="nav.location">Location</a>
+            </nav>
+
+            <!-- Controls: Radio + Language -->
+            <div class="flex items-center gap-2.5">
+                <button id="music-toggle" type="button" aria-label="Toggle background music"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-vice-navy/80 border border-pool-cyan/35 text-xs font-mono text-pool-cyan hover:border-pool-cyan transition-colors cursor-pointer">
+                    <span id="music-icon" class="material-symbols-outlined text-base">volume_up</span>
+                    <span class="hidden sm:inline" id="music-label">LEONIDA FM</span>
+                </button>
+
+                <button id="lang-toggle" type="button"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-deep-charcoal border border-hot-pink/45 text-xs font-mono uppercase tracking-wider text-stucco-white hover:border-hot-pink transition-colors cursor-pointer">
+                    <span class="material-symbols-outlined text-sm text-hot-pink">translate</span>
+                    <span id="lang-label">HI</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================================= -->
+    <!-- HERO SECTION — LEONIDA SUNSET & BEACH                     -->
+    <!-- ========================================================= -->
+    <section id="hero" class="relative min-h-[92vh] flex items-center leonida-sky overflow-hidden pt-10 pb-24">
+        <!-- Horizon Glow -->
+        <div class="absolute top-[18%] left-1/2 -translate-x-1/2 w-[340px] h-[340px] sm:w-[560px] sm:h-[560px] rounded-full opacity-55 blur-3xl pointer-events-none"
+            style="background: radial-gradient(circle, #FF8A3D 0%, #FF2D95 55%, transparent 100%);"></div>
+
+        <!-- Beach & Ocean Waves SVG Backdrop -->
+        <div class="absolute bottom-0 inset-x-0 pointer-events-none select-none">
+            <!-- Ocean Layer -->
+            <svg class="w-full h-32 sm:h-48 block" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                    <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#0F6B8A" />
+                        <stop offset="50%" stop-color="#00B5AD" />
+                        <stop offset="100%" stop-color="#2BC0C9" />
+                    </linearGradient>
+                    <linearGradient id="sandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#141018" />
+                        <stop offset="50%" stop-color="#1E1726" />
+                        <stop offset="100%" stop-color="#141018" />
+                    </linearGradient>
+                </defs>
+                <!-- Deep Bay Water -->
+                <path d="M0,70 C240,105 480,45 720,75 C960,105 1200,50 1440,80 L1440,200 L0,200 Z"
+                    fill="url(#oceanGrad)" opacity="0.88" />
+                <!-- Pool Cyan Shore Foam -->
+                <path class="wave-shimmer"
+                    d="M0,105 C320,130 640,80 960,110 C1180,130 1320,95 1440,110 L1440,200 L0,200 Z" fill="#5CE1E6"
+                    opacity="0.28" />
+                <!-- Beach Shoreline Transition into Deep Charcoal -->
+                <path d="M0,135 C360,115 720,155 1080,130 C1260,118 1380,135 1440,145 L1440,200 L0,200 Z"
+                    fill="url(#sandGrad)" />
+            </svg>
+        </div>
+
+        <!-- Hero Palm Trees (Left & Right) -->
+        <svg class="hidden md:block absolute bottom-6 left-0 w-64 lg:w-80 h-auto text-deep-charcoal pointer-events-none palm-sway"
+            viewBox="0 0 260 320" fill="currentColor" aria-hidden="true">
+            <path d="M25 320 Q48 205 82 105 L94 108 Q68 212 56 320 Z" />
+            <path d="M88 106 Q32 62 0 96 Q44 90 83 112 Z" fill="#1F8A5B" opacity="0.85" />
+            <path d="M88 106 Q50 38 15 40 Q62 58 86 110 Z" />
+            <path d="M90 105 Q96 28 138 15 Q112 60 93 107 Z" fill="#1F8A5B" opacity="0.75" />
+            <path d="M92 108 Q152 50 212 72 Q150 82 94 112 Z" />
+            <path d="M93 113 Q166 102 228 142 Q156 120 92 117 Z" fill="#1F8A5B" opacity="0.8" />
+        </svg>
+
+        <svg class="hidden md:block absolute bottom-6 right-0 w-64 lg:w-80 h-auto text-deep-charcoal pointer-events-none palm-sway-reverse"
+            viewBox="0 0 260 320" fill="currentColor" aria-hidden="true">
+            <path d="M235 320 Q212 205 178 105 L166 108 Q192 212 204 320 Z" />
+            <path d="M172 106 Q228 62 260 96 Q216 90 177 112 Z" fill="#1F8A5B" opacity="0.85" />
+            <path d="M172 106 Q210 38 245 40 Q198 58 174 110 Z" />
+            <path d="M170 105 Q164 28 122 15 Q148 60 167 107 Z" fill="#1F8A5B" opacity="0.75" />
+            <path d="M168 108 Q108 50 48 72 Q110 82 166 112 Z" />
+            <path d="M167 113 Q94 102 32 142 Q104 120 168 117 Z" fill="#1F8A5B" opacity="0.8" />
+        </svg>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                <!-- Left Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left flex flex-col items-center lg:items-start gap-4">
+                    <p id="hero-personal-greeting"
+                        class="hidden font-mono text-sm uppercase tracking-[0.2em] text-pool-cyan bg-deep-charcoal/65 px-4 py-1.5 rounded-full border border-pool-cyan/40">
+                    </p>
+
+                    <div
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-deep-charcoal/70 border border-flamingo-pink/40">
+                        <span class="material-symbols-outlined text-sunset-orange text-base">wb_twilight</span>
+                        <span class="font-mono text-xs uppercase tracking-[0.2em] text-stucco-white"
+                            data-i18n="hero.eyebrow">
+                            Alwar Coast · Leonida Vibe · 2027
+                        </span>
+                    </div>
+
+                    <h1
+                        class="font-display text-6xl sm:text-7xl lg:text-8xl tracking-wide leading-[0.92] drop-shadow-lg">
+                        <span class="block text-stucco-white">DR. PRAGYA</span>
+                        <span class="block vice-gradient-text">&amp; DR. SHUBHAM</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-stucco-white/90 max-w-xl leading-relaxed"
+                        data-i18n="hero.subtitle">
+                        Two doctors, one unforgettable coastal sunset celebration. Join us at Golden Bagh, Alwar as we
+                        trade hospital scrubs for neon nights, poolside beats, and forever vows.
+                    </p>
+
+                    <!-- Telemetry Pill Row -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
+                        <div class="px-4 py-2 rounded-xl vice-glass border border-hot-pink/40 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-hot-pink text-lg">calendar_month</span>
+                            <span class="font-mono text-xs sm:text-sm font-semibold text-stucco-white"
+                                data-i18n="hero.date">15–16 FEB 2027</span>
+                        </div>
+                        <div class="px-4 py-2 rounded-xl vice-glass border border-pool-cyan/40 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-pool-cyan text-lg">location_on</span>
+                            <span class="font-mono text-xs sm:text-sm font-semibold text-stucco-white"
+                                data-i18n="hero.city">GOLDEN BAGH · ALWAR</span>
+                        </div>
+                    </div>
+
+                    <!-- Live Countdown HUD -->
+                    <div class="w-full max-w-md pt-3">
+                        <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-pool-cyan mb-2 text-center lg:text-left"
+                            data-i18n="hero.countdownLabel">
+                            MISSION LAUNCH COUNTDOWN
+                        </p>
+                        <div class="grid grid-cols-4 gap-2.5">
+                            <div class="rounded-xl vice-glass border border-soft-lilac/25 py-3 px-2 text-center">
+                                <span id="cd-days"
+                                    class="block font-display text-3xl sm:text-4xl text-stucco-white leading-none">00</span>
+                                <span class="font-mono text-[10px] uppercase tracking-widest text-flamingo-pink"
+                                    data-i18n="cd.days">Days</span>
+                            </div>
+                            <div class="rounded-xl vice-glass border border-soft-lilac/25 py-3 px-2 text-center">
+                                <span id="cd-hours"
+                                    class="block font-display text-3xl sm:text-4xl text-stucco-white leading-none">00</span>
+                                <span class="font-mono text-[10px] uppercase tracking-widest text-sunset-orange"
+                                    data-i18n="cd.hours">Hrs</span>
+                            </div>
+                            <div class="rounded-xl vice-glass border border-soft-lilac/25 py-3 px-2 text-center">
+                                <span id="cd-mins"
+                                    class="block font-display text-3xl sm:text-4xl text-stucco-white leading-none">00</span>
+                                <span class="font-mono text-[10px] uppercase tracking-widest text-pool-cyan"
+                                    data-i18n="cd.mins">Min</span>
+                            </div>
+                            <div class="rounded-xl vice-glass border border-soft-lilac/25 py-3 px-2 text-center">
+                                <span id="cd-secs"
+                                    class="block font-display text-3xl sm:text-4xl text-stucco-white leading-none">00</span>
+                                <span class="font-mono text-[10px] uppercase tracking-widest text-soft-lilac"
+                                    data-i18n="cd.secs">Sec</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Cover-Art Poster Card -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md group">
+                        <!-- Dual Neon Glow Frame -->
+                        <div
+                            class="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-hot-pink via-electric-violet to-pool-cyan opacity-80 blur-md group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                        <div
+                            class="relative rounded-3xl bg-deep-charcoal p-2.5 border border-stucco-white/20 overflow-hidden">
+                            <div class="relative aspect-[4/5] rounded-2xl overflow-hidden">
+                                <img src="assets/gta6-header.jpeg" alt="Dr. Pragya &amp; Dr. Shubham"
+                                    class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                                <!-- Subtle Vice Gradient Overlay -->
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-deep-charcoal via-transparent to-vice-navy/25">
+                                </div>
+                                <!-- Poster Badge -->
+                                <div
+                                    class="absolute top-3 left-3 px-3 py-1 rounded-full bg-deep-charcoal/80 border border-hot-pink/60 backdrop-blur-md">
+                                    <span
+                                        class="font-mono text-[10px] uppercase tracking-widest text-flamingo-pink">LEONIDA
+                                        EDITION</span>
+                                </div>
+                                <div class="absolute bottom-4 inset-x-4 flex items-end justify-between gap-2">
+                                    <div>
+                                        <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-pool-cyan">
+                                            STARRING</p>
+                                        <p
+                                            class="font-display text-2xl sm:text-3xl tracking-wide text-stucco-white leading-none">
+                                            PRAGYA &amp; SHUBHAM</p>
+                                    </div>
+                                    <span class="font-display text-4xl text-hot-pink leading-none drop-shadow">VI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- THE PROTAGONISTS & ORIGIN STORY                           -->
+    <!-- ========================================================= -->
+    <section id="duo" class="relative py-16 sm:py-24 bg-deep-charcoal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal-item">
+                <span class="font-mono text-xs uppercase tracking-[0.24em] text-pool-cyan" data-i18n="duo.eyebrow">
+                    THE PROTAGONISTS · ORIGIN STORY
+                </span>
+                <h2 class="font-display text-5xl sm:text-6xl tracking-wide text-stucco-white mt-2"
+                    data-i18n="duo.title">
+                    TWO DOCTORS. ONE PULSE.
+                </h2>
+                <p class="text-stucco-white/75 text-base sm:text-lg mt-3 leading-relaxed" data-i18n="duo.story">
+                    Dr. Pragya (Pathologist) &amp; Dr. Shubham (Oncosurgeon) met during 2 AM hospital rounds—and never
+                    stopped checking each other's pulse.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                <!-- Bride Dossier -->
+                <article
+                    class="reveal-item rounded-2xl vice-navy-glass border border-hot-pink/40 p-6 sm:p-8 relative overflow-hidden neon-pink-glow">
+                    <div class="absolute top-0 right-0 px-4 py-1.5 bg-hot-pink text-stucco-white font-mono text-[11px] uppercase tracking-widest rounded-bl-xl font-bold"
+                        data-i18n="duo.brideTag">
+                        THE BRIDE
+                    </div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-hot-pink/20 border border-hot-pink/50 flex items-center justify-center text-hot-pink">
+                            <span class="material-symbols-outlined">biotech</span>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-3xl sm:text-4xl tracking-wide text-stucco-white leading-none">
+                                DR. PRAGYA AGARWAL</h3>
+                            <p class="font-mono text-xs text-flamingo-pink uppercase tracking-wider mt-1"
+                                data-i18n="duo.brideRole">Pathologist · Prayagraj</p>
+                        </div>
+                    </div>
+                    <p class="text-stucco-white/85 text-sm sm:text-base leading-relaxed" data-i18n-html="duo.brideBio">
+                        Daughter of <strong>Dr. Babita &amp; Dr. Rajesh Agarwal</strong>, granddaughter of <strong>Saroj
+                            Devi &amp; Shyam Lal Agarwal</strong>.
+                    </p>
+                </article>
+
+                <!-- Groom Dossier -->
+                <article
+                    class="reveal-item rounded-2xl vice-navy-glass border border-pool-cyan/40 p-6 sm:p-8 relative overflow-hidden neon-cyan-glow">
+                    <div class="absolute top-0 right-0 px-4 py-1.5 bg-pool-cyan text-deep-charcoal font-mono text-[11px] uppercase tracking-widest rounded-bl-xl font-bold"
+                        data-i18n="duo.groomTag">
+                        THE GROOM
+                    </div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-pool-cyan/20 border border-pool-cyan/50 flex items-center justify-center text-pool-cyan">
+                            <span class="material-symbols-outlined">medical_services</span>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-3xl sm:text-4xl tracking-wide text-stucco-white leading-none">
+                                DR. SHUBHAM SINGHAL</h3>
+                            <p class="font-mono text-xs text-pool-cyan uppercase tracking-wider mt-1"
+                                data-i18n="duo.groomRole">Oncosurgeon · Alwar</p>
+                        </div>
+                    </div>
+                    <p class="text-stucco-white/85 text-sm sm:text-base leading-relaxed" data-i18n-html="duo.groomBio">
+                        Son of <strong>Meeta &amp; Radheshyam Singhal</strong>, grandson of <strong>Kiran Devi &amp;
+                            Sampat Ram Singhal</strong>.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- CEREMONIES — 4-PART LEONIDA LINEUP                        -->
+    <!-- ========================================================= -->
+    <section id="missions" class="relative py-16 sm:py-24 overflow-hidden"
+        style="background: linear-gradient(180deg, #141018 0%, #141B4D 50%, #141018 100%);">
+        <!-- Ambient Dusk Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[680px] h-[680px] rounded-full opacity-20 blur-3xl pointer-events-none"
+            style="background: radial-gradient(circle, #8B3DFF 0%, #FF2D95 50%, transparent 100%);"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal-item">
+                <span class="font-mono text-xs uppercase tracking-[0.24em] text-sunset-orange"
+                    data-i18n="missions.eyebrow">
+                    EVENT SCHEDULE · 15–16 FEB 2027
+                </span>
+                <h2 class="font-display text-5xl sm:text-6xl tracking-wide text-stucco-white mt-2"
+                    data-i18n="missions.title">
+                    THE LEONIDA LINEUP
+                </h2>
+                <p class="text-stucco-white/75 text-sm sm:text-base mt-2" data-i18n="missions.subtitle">
+                    Four chapters of music, sunlight, neon nights, and celebration.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                <!-- 1. Haldi -->
+                <article
+                    class="reveal-item group rounded-2xl vice-glass border border-sunset-orange/45 p-5 sm:p-6 flex flex-col justify-between gap-4 hover:border-tangerine transition-colors">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs font-semibold text-tangerine"
+                                data-i18n="missions.haldiTime">15 FEB 2027 · 10:30 AM</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-sunset-orange/20 border border-sunset-orange/40 font-mono text-[11px] uppercase tracking-wider text-warm-peach"
+                                data-i18n="missions.haldiPlace">
+                                Marigold Courtyard
+                            </span>
+                        </div>
+                        <div class="flex items-baseline justify-between gap-2">
+                            <h3 class="font-display text-3xl sm:text-4xl tracking-wide text-stucco-white"
+                                data-i18n="missions.haldiTitle">HALDI &amp; CHOORA</h3>
+                            <span class="font-mono text-xs text-sunset-orange/80">01</span>
+                        </div>
+                    </div>
+                    <div class="rounded-xl overflow-hidden border border-stucco-white/10 aspect-video">
+                        <img src="assets/gta6-haldi.jpeg" alt="Haldi &amp; Choora"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </article>
+
+                <!-- 2. Mehendi -->
+                <article
+                    class="reveal-item group rounded-2xl vice-glass border border-ocean-teal/45 p-5 sm:p-6 flex flex-col justify-between gap-4 hover:border-pool-cyan transition-colors">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs font-semibold text-pool-cyan"
+                                data-i18n="missions.mehendiTime">15 FEB 2027 · 3:30 PM</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-palm-green/25 border border-ocean-teal/45 font-mono text-[11px] uppercase tracking-wider text-pool-cyan"
+                                data-i18n="missions.mehendiPlace">
+                                Peacock Pavilion
+                            </span>
+                        </div>
+                        <div class="flex items-baseline justify-between gap-2">
+                            <h3 class="font-display text-3xl sm:text-4xl tracking-wide text-stucco-white"
+                                data-i18n="missions.mehendiTitle">MEHENDI</h3>
+                            <span class="font-mono text-xs text-pool-cyan/80">02</span>
+                        </div>
+                    </div>
+                    <div class="rounded-xl overflow-hidden border border-stucco-white/10 aspect-video">
+                        <img src="assets/gta6-mehendi.jpg" alt="Mehendi"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </article>
+
+                <!-- 3. Sangeet -->
+                <article
+                    class="reveal-item group rounded-2xl vice-glass border border-electric-violet/50 p-5 sm:p-6 flex flex-col justify-between gap-4 hover:border-soft-lilac transition-colors">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs font-semibold text-soft-lilac"
+                                data-i18n="missions.sangeetTime">15 FEB 2027 · 7:30 PM</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-electric-violet/25 border border-soft-lilac/40 font-mono text-[11px] uppercase tracking-wider text-soft-lilac"
+                                data-i18n="missions.sangeetPlace">
+                                Sheesh Mahal Lawn
+                            </span>
+                        </div>
+                        <div class="flex items-baseline justify-between gap-2">
+                            <h3 class="font-display text-3xl sm:text-4xl tracking-wide text-stucco-white"
+                                data-i18n="missions.sangeetTitle">SANGEET SANDHYA</h3>
+                            <span class="font-mono text-xs text-soft-lilac/80">03</span>
+                        </div>
+                    </div>
+                    <div class="rounded-xl overflow-hidden border border-stucco-white/10 aspect-video">
+                        <img src="assets/gta6-sangeet.jpeg" alt="Sangeet Sandhya"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </article>
+
+                <!-- 4. Baraat & Pheras -->
+                <article
+                    class="reveal-item group rounded-2xl vice-glass border-2 border-hot-pink/70 p-5 sm:p-6 flex flex-col justify-between gap-4 neon-pink-glow hover:border-flamingo-pink transition-colors">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs font-semibold text-hot-pink"
+                                data-i18n="missions.pherasTime">16 FEB 2027 · 6:30 PM</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-gradient-to-r from-hot-pink to-sunset-orange font-mono text-[11px] uppercase tracking-wider text-stucco-white font-bold"
+                                data-i18n="missions.pherasPlace">
+                                Grand Finale · Mandap
+                            </span>
+                        </div>
+                        <div class="flex items-baseline justify-between gap-2">
+                            <h3 class="font-display text-3xl sm:text-4xl tracking-wide vice-gradient-text"
+                                data-i18n="missions.pherasTitle">BARAAT &amp; SHUBH PHERAS</h3>
+                            <span class="font-mono text-xs text-hot-pink">04</span>
+                        </div>
+                    </div>
+                    <div class="rounded-xl overflow-hidden border border-hot-pink/30 aspect-video">
+                        <img src="assets/gta6-baraat.jpeg" alt="Baraat &amp; Shubh Pheras"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- LOCATION & FAST TRAVEL — GOLDEN BAGH, ALWAR               -->
+    <!-- ========================================================= -->
+    <section id="location" class="relative py-16 sm:py-24 bg-deep-charcoal border-t border-soft-lilac/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                <!-- Venue Image -->
+                <div class="lg:col-span-6 reveal-item">
+                    <div
+                        class="relative rounded-2xl p-1.5 bg-gradient-to-br from-pool-cyan via-electric-violet to-hot-pink">
+                        <div class="rounded-xl overflow-hidden bg-deep-charcoal">
+                            <img src="assets/gta6-venue.jpeg" alt="Golden Bagh, Alwar"
+                                class="w-full aspect-video object-cover">
+                        </div>
+                    </div>
+                    <div class="mt-3 flex items-center justify-between font-mono text-xs text-soft-lilac/75 px-1">
+                        <span>GPS · 27.5186° N, 76.5899° E</span>
+                        <span class="text-pool-cyan">ALWAR · RAJASTHAN</span>
+                    </div>
+                </div>
+
+                <!-- Travel Details -->
+                <div
+                    class="lg:col-span-6 flex flex-col gap-5 text-center lg:text-left items-center lg:items-start reveal-item">
+                    <span class="font-mono text-xs uppercase tracking-[0.24em] text-pool-cyan"
+                        data-i18n="venue.eyebrow">
+                        DESTINATION · FAST TRAVEL
+                    </span>
+                    <h2 class="font-display text-5xl sm:text-6xl tracking-wide text-stucco-white leading-none"
+                        data-i18n="venue.title">
+                        GOLDEN BAGH, ALWAR
+                    </h2>
+                    <p class="text-stucco-white/80 text-base leading-relaxed max-w-xl" data-i18n="venue.desc">
+                        Set against the Aravalli hills in Alwar—spacious open lawns, palm-lined walkways, and starlit
+                        celebration grounds.
+                    </p>
+
+                    <div class="w-full grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+                        <div class="rounded-xl vice-navy-glass border border-ocean-teal/40 p-4">
+                            <div class="flex items-center gap-2 text-pool-cyan mb-1">
+                                <span class="material-symbols-outlined text-lg">train</span>
+                                <span class="font-mono text-xs uppercase tracking-wider font-bold"
+                                    data-i18n="venue.railTitle">BY RAIL</span>
+                            </div>
+                            <p class="text-sm text-stucco-white/80" data-i18n="venue.railDesc">
+                                20 mins from Alwar Junction (Shatabdi &amp; Vande Bharat stop)
+                            </p>
+                        </div>
+
+                        <div class="rounded-xl vice-navy-glass border border-sunset-orange/40 p-4">
+                            <div class="flex items-center gap-2 text-sunset-orange mb-1">
+                                <span class="material-symbols-outlined text-lg">flight_land</span>
+                                <span class="font-mono text-xs uppercase tracking-wider font-bold"
+                                    data-i18n="venue.roadTitle">BY ROAD / AIR</span>
+                            </div>
+                            <p class="text-sm text-stucco-white/80" data-i18n="venue.roadDesc">
+                                2.5 hrs via Delhi–Mumbai Expressway from IGI Airport
+                            </p>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/place/GOLDEN+BAGH+ALWAR-SARISKA/@27.5186338,76.5899716,17z/data=!3m1!4b1!4m9!3m8!1s0x39729b9de8be1431:0x77996c7363c1372b!5m2!4m1!1i2!8m2!3d27.5186338!4d76.5899716!16s%2Fg%2F11z1_qb6br?entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank" rel="noopener noreferrer"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-ocean-teal via-lagoon-aqua to-pool-cyan text-deep-charcoal font-mono text-sm font-bold uppercase tracking-wider hover:scale-[1.03] active:scale-95 transition-transform">
+                        <span class="material-symbols-outlined text-xl">near_me</span>
+                        <span data-i18n="venue.mapsCta">OPEN IN GOOGLE MAPS</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PERSONALIZED VIP PASS SECTION (SHOWN WHEN ?name= IS SET)  -->
+    <!-- ========================================================= -->
+    <section id="custom-message-section" class="hidden py-16 sm:py-20 leonida-sky relative overflow-hidden">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div
+                class="rounded-3xl vice-glass border border-pool-cyan/50 p-7 sm:p-10 text-center neon-cyan-glow flex flex-col items-center gap-4">
+                <span
+                    class="px-3.5 py-1 rounded-full bg-hot-pink/25 border border-hot-pink/50 font-mono text-xs uppercase tracking-[0.2em] text-flamingo-pink"
+                    data-i18n="invite.badge">
+                    VIP GUEST PASS
+                </span>
+                <h2 class="font-display text-4xl sm:text-5xl tracking-wide text-stucco-white" data-i18n="invite.title">
+                    WE WISH TO SEE YOU THERE
+                </h2>
+                <p id="invite-personal-greeting" class="hidden font-display text-3xl text-pool-cyan tracking-wide"></p>
+                <p id="invite-personal-message"
+                    class="text-base sm:text-lg text-stucco-white/85 max-w-xl leading-relaxed"></p>
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-warm-peach pt-2"
+                    data-i18n="invite.families">
+                    WITH LOVE · AGARWAL &amp; SINGHAL FAMILIES
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- FOOTER                                                    -->
+    <!-- ========================================================= -->
+    <footer class="bg-deep-charcoal border-t border-soft-lilac/15 py-10">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+            <div class="flex items-center gap-2.5">
+                <span class="font-display text-2xl tracking-wider vice-gradient-text">VI</span>
+                <span class="font-mono text-xs uppercase tracking-widest text-stucco-white" data-i18n="footer.brand">
+                    DR. PRAGYA &amp; DR. SHUBHAM · 2027
+                </span>
+            </div>
+            <p class="font-mono text-xs text-soft-lilac/70" data-i18n="footer.sub">
+                Agarwal &amp; Singhal Families · Prayagraj, UP &amp; Alwar, RJ
+            </p>
+        </div>
+        <div
+            class="w-full h-1.5 mt-8 bg-gradient-to-r from-hot-pink via-electric-violet via-pool-cyan to-sunset-orange">
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- INTERACTIVE SCRIPT: GATE, AUDIO, COUNTDOWN, I18N, PARAMS  -->
+    <!-- ========================================================= -->
+    <script>
+        (() => {
+            const translations = {
+                en: {
+                    pageTitle: 'Dr. Pragya & Dr. Shubham — Leonida Edition | 15–16 Feb 2027, Alwar',
+                    'gate.badge': 'State of Leonida · Wedding Special',
+                    'gate.cta': 'ENTER CELEBRATION',
+                    'gate.audioHint': 'Tap to unlock Leonida Radio & Invitation',
+                    'nav.duo': 'The Duo',
+                    'nav.missions': 'Lineup',
+                    'nav.location': 'Location',
+                    'hero.eyebrow': 'Alwar Coast · Leonida Vibe · 2027',
+                    'hero.subtitle': 'Two doctors, one unforgettable coastal sunset celebration. Join us at Golden Bagh, Alwar as we trade hospital scrubs for neon nights, poolside beats, and forever vows.',
+                    'hero.date': '15–16 FEB 2027',
+                    'hero.city': 'GOLDEN BAGH · ALWAR',
+                    'hero.countdownLabel': 'MISSION LAUNCH COUNTDOWN',
+                    'cd.days': 'Days',
+                    'cd.hours': 'Hrs',
+                    'cd.mins': 'Min',
+                    'cd.secs': 'Sec',
+                    'duo.eyebrow': 'THE PROTAGONISTS · ORIGIN STORY',
+                    'duo.title': 'TWO DOCTORS. ONE PULSE.',
+                    'duo.story': "Dr. Pragya (Pathologist) & Dr. Shubham (Oncosurgeon) met during 2 AM hospital rounds—and never stopped checking each other's pulse.",
+                    'duo.brideTag': 'THE BRIDE',
+                    'duo.brideRole': 'Pathologist · Prayagraj',
+                    'duo.brideBio': 'Daughter of <strong>Dr. Babita &amp; Dr. Rajesh Agarwal</strong>, granddaughter of <strong>Saroj Devi &amp; Shyam Lal Agarwal</strong>.',
+                    'duo.groomTag': 'THE GROOM',
+                    'duo.groomRole': 'Oncosurgeon · Alwar',
+                    'duo.groomBio': 'Son of <strong>Meeta &amp; Radheshyam Singhal</strong>, grandson of <strong>Kiran Devi &amp; Sampat Ram Singhal</strong>.',
+                    'missions.eyebrow': 'EVENT SCHEDULE · 15–16 FEB 2027',
+                    'missions.title': 'THE LEONIDA LINEUP',
+                    'missions.subtitle': 'Four chapters of music, sunlight, neon nights, and celebration.',
+                    'missions.haldiTime': '15 FEB 2027 · 10:30 AM',
+                    'missions.haldiPlace': 'Marigold Courtyard',
+                    'missions.haldiTitle': 'HALDI & CHOORA',
+                    'missions.mehendiTime': '15 FEB 2027 · 3:30 PM',
+                    'missions.mehendiPlace': 'Peacock Pavilion',
+                    'missions.mehendiTitle': 'MEHENDI',
+                    'missions.sangeetTime': '15 FEB 2027 · 7:30 PM',
+                    'missions.sangeetPlace': 'Sheesh Mahal Lawn',
+                    'missions.sangeetTitle': 'SANGEET SANDHYA',
+                    'missions.pherasTime': '16 FEB 2027 · 6:30 PM',
+                    'missions.pherasPlace': 'Grand Finale · Mandap',
+                    'missions.pherasTitle': 'BARAAT & SHUBH PHERAS',
+                    'venue.eyebrow': 'DESTINATION · FAST TRAVEL',
+                    'venue.title': 'GOLDEN BAGH, ALWAR',
+                    'venue.desc': 'Set against the Aravalli hills in Alwar—spacious open lawns, palm-lined walkways, and starlit celebration grounds.',
+                    'venue.railTitle': 'BY RAIL',
+                    'venue.railDesc': '20 mins from Alwar Junction (Shatabdi & Vande Bharat stop)',
+                    'venue.roadTitle': 'BY ROAD / AIR',
+                    'venue.roadDesc': '2.5 hrs via Delhi–Mumbai Expressway from IGI Airport',
+                    'venue.mapsCta': 'OPEN IN GOOGLE MAPS',
+                    'invite.badge': 'VIP GUEST PASS',
+                    'invite.title': 'WE WISH TO SEE YOU THERE',
+                    'invite.families': 'WITH LOVE · AGARWAL & SINGHAL FAMILIES',
+                    'footer.brand': 'DR. PRAGYA & DR. SHUBHAM · 2027',
+                    'footer.sub': 'Agarwal & Singhal Families · Prayagraj, UP & Alwar, RJ',
+                },
+                hi: {
+                    pageTitle: 'डॉ. प्रज्ञा एवं डॉ. शुभम — लियोनिडा संस्करण | 15–16 फरवरी 2027, अलवर',
+                    'gate.badge': 'लियोनिडा विशेष · विवाह आमंत्रण',
+                    'gate.cta': 'उत्सव में प्रवेश करें',
+                    'gate.audioHint': 'संगीत और आमंत्रण खोलने के लिए टैप करें',
+                    'nav.duo': 'वर-वधू',
+                    'nav.missions': 'कार्यक्रम',
+                    'nav.location': 'स्थान',
+                    'hero.eyebrow': 'अलवर · लियोनिडा थीम · 2027',
+                    'hero.subtitle': 'दो डॉक्टर, एक अविस्मरणीय सूर्यास्त उत्सव। गोल्डन बाग, अलवर में संगीत, रंगों और खुशियों की इस शाम में हमारे साथ शामिल हों।',
+                    'hero.date': '15–16 फरवरी 2027',
+                    'hero.city': 'गोल्डन बाग · अलवर',
+                    'hero.countdownLabel': 'शुभ आरंभ काउंटडाउन',
+                    'cd.days': 'दिन',
+                    'cd.hours': 'घंटे',
+                    'cd.mins': 'मिनट',
+                    'cd.secs': 'सेकंड',
+                    'duo.eyebrow': 'हमारी कहानी',
+                    'duo.title': 'दो डॉक्टर. एक धड़कन.',
+                    'duo.story': 'डॉ. प्रज्ञा (पैथोलॉजिस्ट) और डॉ. शुभम (ऑन्कोसर्जन) की मुलाकात रात 2 बजे अस्पताल के राउंड के दौरान हुई—और फिर यह साथ हमेशा के लिए जुड़ गया।',
+                    'duo.brideTag': 'वधू',
+                    'duo.brideRole': 'पैथोलॉजिस्ट · प्रयागराज',
+                    'duo.brideBio': '<strong>डॉ. बबीता एवं डॉ. राजेश अग्रवाल</strong> की सुपुत्री, <strong>सरोज देवी एवं श्याम लाल अग्रवाल</strong> की पौत्री।',
+                    'duo.groomTag': 'वर',
+                    'duo.groomRole': 'ऑन्कोसर्जन · अलवर',
+                    'duo.groomBio': '<strong>मीता एवं राधेश्याम सिंघल</strong> के सुपुत्र, <strong>किरण देवी एवं संपत राम सिंघल</strong> के पौत्र।',
+                    'missions.eyebrow': 'विवाह कार्यक्रम · 15–16 फरवरी 2027',
+                    'missions.title': 'उत्सव की रूपरेखा',
+                    'missions.subtitle': 'संगीत, रोशनी और आनंद के चार खूबसूरत पड़ाव।',
+                    'missions.haldiTime': '15 फरवरी 2027 · प्रातः 10:30',
+                    'missions.haldiPlace': 'गेंदा प्रांगण',
+                    'missions.haldiTitle': 'हल्दी एवं चूड़ा',
+                    'missions.mehendiTime': '15 फरवरी 2027 · दोपहर 3:30',
+                    'missions.mehendiPlace': 'मयूर मंडप',
+                    'missions.mehendiTitle': 'मेहंदी',
+                    'missions.sangeetTime': '15 फरवरी 2027 · सायं 7:30',
+                    'missions.sangeetPlace': 'शीश महल लॉन',
+                    'missions.sangeetTitle': 'संगीत संध्या',
+                    'missions.pherasTime': '16 फरवरी 2027 · सायं 6:30',
+                    'missions.pherasPlace': 'पावन मंडप',
+                    'missions.pherasTitle': 'बारात एवं शुभ फेरे',
+                    'venue.eyebrow': 'विवाह स्थल · अलवर',
+                    'venue.title': 'गोल्डन बाग, अलवर',
+                    'venue.desc': 'अरावली की पहाड़ियों के बीच स्थित गोल्डन बाग, अलवर में खुले लॉन और भव्य उत्सव का संगम।',
+                    'venue.railTitle': 'रेल द्वारा',
+                    'venue.railDesc': 'अलवर जंक्शन से 20 मिनट (शताब्दी एवं वंदे भारत स्टॉप)',
+                    'venue.roadTitle': 'सड़क / हवाई मार्ग',
+                    'venue.roadDesc': 'दिल्ली–मुंबई एक्सप्रेसवे से IGI एयरपोर्ट से 2.5 घंटे',
+                    'venue.mapsCta': 'गूगल मैप्स में देखें',
+                    'invite.badge': 'विशेष अतिथि पास',
+                    'invite.title': 'आपके स्नेहिल आगमन की प्रतीक्षा',
+                    'invite.families': 'स्नेह सहित · अग्रवाल एवं सिंघल परिवार',
+                    'footer.brand': 'डॉ. प्रज्ञा एवं डॉ. शुभम · 2027',
+                    'footer.sub': 'अग्रवाल एवं सिंघल परिवार · प्रयागराज, उ.प्र. एवं अलवर, राज.',
+                }
+            };
+
+            const params = new URLSearchParams(window.location.search);
+            const hindiParam = params.get('hindi');
+            let currentLang = (params.has('hindi') && hindiParam !== 'false' && hindiParam !== '0') ? 'hi' : 'en';
+            const guestName = (params.get('name') || '').trim();
+            const customMessage = (params.get('message') || '').trim();
+
+            const gate = document.getElementById('leonida-gate');
+            const enterBtn = document.getElementById('enter-btn');
+            const bgMusic = document.getElementById('bg-music');
+            const musicToggle = document.getElementById('music-toggle');
+            const musicIcon = document.getElementById('music-icon');
+            const langToggle = document.getElementById('lang-toggle');
+            const langLabel = document.getElementById('lang-label');
+
+            let isPlaying = false;
+
+            function syncMusicUI() {
+                if (!musicIcon) return;
+                musicIcon.textContent = isPlaying ? 'volume_up' : 'volume_off';
+            }
+
+            function startMusic() {
+                if (!bgMusic) return;
+                bgMusic.volume = 0.55;
+                bgMusic.play().then(() => {
+                    isPlaying = true;
+                    syncMusicUI();
+                }).catch(() => {
+                    isPlaying = false;
+                    syncMusicUI();
+                });
+            }
+
+            if (enterBtn && gate) {
+                enterBtn.addEventListener('click', () => {
+                    gate.classList.add('gate-hidden');
+                    startMusic();
+                });
+            }
+
+            if (musicToggle && bgMusic) {
+                musicToggle.addEventListener('click', () => {
+                    if (bgMusic.paused) {
+                        startMusic();
+                    } else {
+                        bgMusic.pause();
+                        isPlaying = false;
+                        syncMusicUI();
+                    }
+                });
+            }
+
+            function updateGreeting(lang) {
+                const gateGreeting = document.getElementById('gate-greeting');
+                const gateMessage = document.getElementById('gate-message');
+                const heroGreeting = document.getElementById('hero-personal-greeting');
+                const customSection = document.getElementById('custom-message-section');
+                const inviteGreeting = document.getElementById('invite-personal-greeting');
+                const inviteMessage = document.getElementById('invite-personal-message');
+
+                if (gateGreeting && gateMessage) {
+                    if (lang === 'hi') {
+                        gateGreeting.textContent = guestName ? `नमस्ते ${guestName}` : 'सादर नमस्ते';
+                        gateMessage.textContent = 'आशा है आप सकुशल होंगे। डॉ. प्रज्ञा एवं डॉ. शुभम के शुभ विवाह में आपका सादर स्वागत है।';
+                    } else {
+                        gateGreeting.textContent = guestName ? `WELCOME, ${guestName}` : 'WELCOME TO LEONIDA';
+                        gateMessage.textContent = "Hope you're doing great. You're invited to celebrate the wedding of Dr. Pragya & Dr. Shubham in Alwar.";
+                    }
+                }
+
+                if (heroGreeting) {
+                    if (guestName) {
+                        heroGreeting.textContent = lang === 'hi' ? `प्रिय ${guestName},` : `VIP GUEST · ${guestName}`;
+                        heroGreeting.classList.remove('hidden');
+                    } else {
+                        heroGreeting.classList.add('hidden');
+                    }
+                }
+
+                if (customSection) {
+                    customSection.classList.toggle('hidden', !guestName);
+                }
+
+                if (inviteGreeting) {
+                    if (guestName) {
+                        inviteGreeting.textContent = lang === 'hi' ? `प्रिय ${guestName},` : `Dear ${guestName},`;
+                        inviteGreeting.classList.remove('hidden');
+                    } else {
+                        inviteGreeting.classList.add('hidden');
+                    }
+                }
+
+                if (inviteMessage) {
+                    if (!guestName) {
+                        inviteMessage.textContent = '';
+                    } else if (customMessage) {
+                        inviteMessage.textContent = customMessage;
+                    } else if (lang === 'hi') {
+                        inviteMessage.textContent = 'जीवन के इस पावन अध्याय की शुरुआत में आपकी उपस्थिति और आशीर्वाद हमारे लिए अत्यंत अमूल्य हैं। 15–16 फरवरी 2027 को अलवर में इस उत्सव में शामिल होने के लिए सादर आमंत्रण।';
+                    } else {
+                        inviteMessage.textContent = 'Your presence and blessings mean the world to us as we begin this new chapter together. We warmly wish to see you and your family in Alwar on 15–16 February 2027.';
+                    }
+                }
+            }
+
+            function applyLanguage(lang, syncUrl = false) {
+                currentLang = lang === 'hi' ? 'hi' : 'en';
+                const dict = translations[currentLang];
+                document.documentElement.lang = currentLang;
+                document.title = dict.pageTitle;
+
+                document.querySelectorAll('[data-i18n]').forEach((el) => {
+                    const key = el.getAttribute('data-i18n');
+                    if (key && dict[key] !== undefined) el.textContent = dict[key];
+                });
+
+                document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+                    const key = el.getAttribute('data-i18n-html');
+                    if (key && dict[key] !== undefined) el.innerHTML = dict[key];
+                });
+
+                if (langLabel) {
+                    langLabel.textContent = currentLang === 'en' ? 'HI' : 'EN';
+                }
+
+                updateGreeting(currentLang);
+
+                if (syncUrl) {
+                    const nextUrl = new URL(window.location.href);
+                    if (currentLang === 'hi') {
+                        nextUrl.searchParams.set('hindi', 'true');
+                    } else {
+                        nextUrl.searchParams.delete('hindi');
+                    }
+                    window.history.replaceState({}, '', nextUrl.toString());
+                }
+            }
+
+            if (langToggle) {
+                langToggle.addEventListener('click', () => {
+                    applyLanguage(currentLang === 'en' ? 'hi' : 'en', true);
+                });
+            }
+
+            // Countdown to 16 Feb 2027 18:30 IST
+            const targetDate = new Date('2027-02-16T18:30:00+05:30').getTime();
+            const cdDays = document.getElementById('cd-days');
+            const cdHours = document.getElementById('cd-hours');
+            const cdMins = document.getElementById('cd-mins');
+            const cdSecs = document.getElementById('cd-secs');
+
+            function updateCountdown() {
+                const now = Date.now();
+                const diff = Math.max(0, targetDate - now);
+                const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const m = Math.floor((diff / (1000 * 60)) % 60);
+                const s = Math.floor((diff / 1000) % 60);
+
+                if (cdDays) cdDays.textContent = String(d).padStart(2, '0');
+                if (cdHours) cdHours.textContent = String(h).padStart(2, '0');
+                if (cdMins) cdMins.textContent = String(m).padStart(2, '0');
+                if (cdSecs) cdSecs.textContent = String(s).padStart(2, '0');
+            }
+
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // Scroll reveal observer
+            const revealEls = document.querySelectorAll('.reveal-item');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+                revealEls.forEach((el) => observer.observe(el));
+            } else {
+                revealEls.forEach((el) => el.classList.add('is-visible'));
+            }
+
+            // Initialize language
+            applyLanguage(currentLang, false);
+        })();
+    </script>
+</body>
+
+</html>
