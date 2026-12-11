@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitation URL Maker · Dr. Pragya &amp; Dr. Shubham</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script id="tailwind-config">
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'zari-gold': '#D4AF37',
+                        'peacock-teal': '#0F6D6E',
+                        'rani-pink': '#B81457',
+                        'dupatta-red': '#B42733',
+                        'light-primary': '#900041',
+                        'light-on-primary': '#FFFFFF',
+                        'light-secondary': '#7E5700',
+                        'light-surface': '#FFF8F7',
+                        'light-surface-container-lowest': '#FFFFFF',
+                        'light-surface-container-low': '#FFF0F1',
+                        'light-surface-container': '#FFE8EC',
+                        'light-on-surface': '#26181B',
+                        'light-on-surface-variant': '#594045',
+                        'light-outline': '#8D7075',
+                        'light-outline-variant': '#E0BEC4',
+                    },
+                    fontFamily: {
+                        'display': ['"Cormorant Garamond"', 'serif'],
+                        'body': ['"Lato"', '"Noto Sans Devanagari"', 'sans-serif'],
+                        'mono': ['"Spline Sans Mono"', 'monospace'],
+                    },
+                },
+            },
+        };
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Lato:wght@400;700&family=Noto+Sans+Devanagari:wght@400;500;700&family=Spline+Sans+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased flex flex-col">
+    <div class="w-full h-1.5 md:h-2 bg-dupatta-red"></div>
+
+    <main class="flex-1 w-full max-w-xl mx-auto px-4 sm:px-6 py-6 sm:py-10">
+        <div class="bg-light-surface-container-lowest border border-zari-gold rounded-2xl shadow-md overflow-hidden">
+            <!-- 4:3 Cropped Header Image -->
+            <div class="w-full aspect-[4/3] overflow-hidden bg-light-surface-container border-b border-zari-gold/60">
+                <img src="./assets/header.jpeg"
+                    alt="Dr. Pragya &amp; Dr. Shubham Wedding Invitation Header"
+                    class="w-full h-full object-cover object-center">
+            </div>
+
+            <div class="p-5 sm:p-7 flex flex-col gap-5">
+                <div class="text-center">
+                    <p class="font-mono text-xs uppercase tracking-widest text-light-secondary">Shubh Vivah · Link Generator</p>
+                    <h1 class="font-display text-3xl sm:text-4xl font-bold text-light-on-surface mt-1">
+                        Invitation URL Maker
+                    </h1>
+                </div>
+
+                <!-- Guest Name -->
+                <div class="flex flex-col gap-1.5">
+                    <label for="guest-name" class="text-sm font-bold text-light-on-surface">
+                        Name
+                    </label>
+                    <input id="guest-name" type="text" placeholder="John Doe" autocomplete="off"
+                        class="w-full rounded-xl border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </div>
+
+                <!-- Custom Message -->
+                <div class="flex flex-col gap-1.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <label for="guest-message" class="text-sm font-bold text-light-on-surface">
+                            Message
+                        </label>
+                        <span class="text-xs text-light-on-surface-variant">Optional · defaults if blank</span>
+                    </div>
+                    <textarea id="guest-message" rows="3" placeholder="Wish to see you..."
+                        class="w-full rounded-xl border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 resize-y"></textarea>
+                </div>
+
+                <!-- Processed URL -->
+                <div class="flex flex-col gap-1.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-sm font-bold text-light-on-surface">Processed URL</span>
+                        <a id="preview-link" href="index.html" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-1 text-xs font-bold text-peacock-teal hover:underline">
+                            <span>Open preview</span>
+                            <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span>
+                        </a>
+                    </div>
+                    <div id="processed-url" tabindex="0" role="textbox" aria-readonly="true" aria-label="Processed invitation URL"
+                        class="w-full rounded-xl border border-zari-gold/70 bg-light-surface-container-low px-3.5 py-3 font-mono text-xs sm:text-sm text-light-on-surface break-all select-all">
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                    <button id="hindi-toggle" type="button" aria-pressed="false"
+                        class="inline-flex items-center justify-center gap-2 rounded-xl border border-zari-gold bg-light-surface-container-low px-4 py-3 text-sm font-bold text-light-on-surface transition-colors hover:bg-light-surface-container focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                        <span id="hindi-icon" class="material-symbols-outlined text-lg" aria-hidden="true">translate</span>
+                        <span id="hindi-label">Convert to Hindi</span>
+                    </button>
+
+                    <button id="copy-btn" type="button"
+                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-light-primary px-4 py-3 text-sm font-bold text-light-on-primary shadow-sm transition-colors hover:bg-rani-pink focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                        <span id="copy-icon" class="material-symbols-outlined text-lg" aria-hidden="true">content_copy</span>
+                        <span id="copy-label">Copy URL to Clipboard</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="w-full h-1.5 bg-dupatta-red"></div>
+
+    <script>
+        (function () {
+            const nameInput = document.getElementById('guest-name');
+            const messageInput = document.getElementById('guest-message');
+            const processedUrlEl = document.getElementById('processed-url');
+            const previewLinkEl = document.getElementById('preview-link');
+            const hindiToggleBtn = document.getElementById('hindi-toggle');
+            const hindiIconEl = document.getElementById('hindi-icon');
+            const hindiLabelEl = document.getElementById('hindi-label');
+            const copyBtn = document.getElementById('copy-btn');
+            const copyIconEl = document.getElementById('copy-icon');
+            const copyLabelEl = document.getElementById('copy-label');
+
+            let isHindi = false;
+            let copyResetTimer = null;
+
+            function buildUrl() {
+                const url = new URL('index.html', window.location.href);
+                const name = nameInput.value.trim();
+                const message = messageInput.value.trim();
+
+                if (name) {
+                    url.searchParams.set('name', name);
+                }
+                if (message) {
+                    url.searchParams.set('message', message);
+                }
+                if (isHindi) {
+                    url.searchParams.set('hindi', 'true');
+                }
+
+                return url.toString();
+            }
+
+            function renderUrl() {
+                const urlString = buildUrl();
+                processedUrlEl.textContent = urlString;
+                previewLinkEl.href = urlString;
+            }
+
+            function renderHindiButton() {
+                hindiToggleBtn.setAttribute('aria-pressed', String(isHindi));
+                if (isHindi) {
+                    hindiToggleBtn.classList.remove('bg-light-surface-container-low', 'text-light-on-surface', 'hover:bg-light-surface-container', 'border-zari-gold');
+                    hindiToggleBtn.classList.add('bg-peacock-teal', 'text-white', 'border-peacock-teal', 'hover:opacity-95');
+                    hindiIconEl.textContent = 'check_circle';
+                    hindiLabelEl.textContent = 'Hindi Enabled (हिन्दी)';
+                } else {
+                    hindiToggleBtn.classList.remove('bg-peacock-teal', 'text-white', 'border-peacock-teal', 'hover:opacity-95');
+                    hindiToggleBtn.classList.add('bg-light-surface-container-low', 'text-light-on-surface', 'hover:bg-light-surface-container', 'border-zari-gold');
+                    hindiIconEl.textContent = 'translate';
+                    hindiLabelEl.textContent = 'Convert to Hindi';
+                }
+            }
+
+            function showCopiedConfirmation() {
+                if (copyResetTimer) {
+                    clearTimeout(copyResetTimer);
+                }
+                copyBtn.classList.remove('bg-light-primary', 'hover:bg-rani-pink');
+                copyBtn.classList.add('bg-peacock-teal');
+                copyIconEl.textContent = 'check_circle';
+                copyLabelEl.textContent = 'URL Copied!';
+
+                copyResetTimer = setTimeout(() => {
+                    copyBtn.classList.remove('bg-peacock-teal');
+                    copyBtn.classList.add('bg-light-primary', 'hover:bg-rani-pink');
+                    copyIconEl.textContent = 'content_copy';
+                    copyLabelEl.textContent = 'Copy URL to Clipboard';
+                }, 2000);
+            }
+
+            async function copyToClipboard(text) {
+                if (navigator.clipboard && window.isSecureContext) {
+                    try {
+                        await navigator.clipboard.writeText(text);
+                        return true;
+                    } catch (_) {
+                        // Fall through to execCommand fallback
+                    }
+                }
+
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                let copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } finally {
+                    document.body.removeChild(textarea);
+                }
+                return copied;
+            }
+
+            nameInput.addEventListener('input', renderUrl);
+            messageInput.addEventListener('input', renderUrl);
+
+            hindiToggleBtn.addEventListener('click', () => {
+                isHindi = !isHindi;
+                renderHindiButton();
+                renderUrl();
+            });
+
+            copyBtn.addEventListener('click', async () => {
+                const urlString = buildUrl();
+                const ok = await copyToClipboard(urlString);
+                if (ok) {
+                    showCopiedConfirmation();
+                }
+            });
+
+            renderHindiButton();
+            renderUrl();
+        })();
+    </script>
+</body>
+
+</html>

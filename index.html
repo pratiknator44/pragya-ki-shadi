@@ -368,7 +368,43 @@
 </head>
 
 <body
-    class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+    class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary
+    selection:text-light-on-primary overflow-hidden">
+    <!-- Opening Door Overlay -->
+    <div id="invite-door-overlay" role="dialog" aria-modal="true" aria-labelledby="door-greeting"
+        class="fixed inset-0 z-[60] flex items-center justify-center overflow-hidden">
+        <!-- Left Door Panel -->
+        <div id="door-left" aria-hidden="true"
+            class="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-br from-[#FFF0F1] via-[#FFE8EC] to-[#F6DCE0] border-r-2 border-zari-gold shadow-2xl transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)]">
+            <div class="absolute inset-4 sm:inset-6 border border-zari-gold/40 rounded-l-2xl pointer-events-none"></div>
+        </div>
+        <!-- Right Door Panel -->
+        <div id="door-right" aria-hidden="true"
+            class="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-bl from-[#FFF0F1] via-[#FFE8EC] to-[#F6DCE0] border-l-2 border-zari-gold shadow-2xl transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)]">
+            <div class="absolute inset-4 sm:inset-6 border border-zari-gold/40 rounded-r-2xl pointer-events-none"></div>
+        </div>
+
+        <!-- Center Seal / Welcome Card -->
+        <div id="door-card"
+            class="relative z-10 w-[90%] max-w-md rounded-2xl bg-light-surface-container-lowest/95 backdrop-blur-md border-2 border-zari-gold p-6 sm:p-9 shadow-2xl flex flex-col items-center text-center gap-4 transition-all duration-300">
+            <img src="assets/ganesh.png" alt="Shree Ganeshaya Namah" class="w-14 h-14 object-contain">
+            <span class="font-mono text-xs uppercase tracking-widest text-light-secondary">Shubh Vivah · 16 Feb
+                2027</span>
+            <h2 id="door-greeting" class="font-display text-3xl sm:text-4xl font-bold text-light-primary text-balance">
+                Welcome!
+            </h2>
+            <p id="door-message"
+                class="font-body text-body-md sm:text-body-lg text-light-on-surface-variant text-pretty">
+                Wish you are doing well. You're invited to celebrate the wedding of Dr. Pragya &amp; Dr. Shubham.
+            </p>
+            <button id="door-open-btn" type="button"
+                class="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-light-primary hover:bg-rani-pink text-light-on-primary border border-zari-gold px-8 py-3 font-label text-label-lg tracking-wide shadow-md transition-all hover:shadow-lg active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span id="door-open-label">Open</span>
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+            </button>
+        </div>
+    </div>
+
     <div class="min-h-screen flex flex-col relative overflow-x-hidden">
 
         <!-- Top Crimson Dupatta Ribbon -->
@@ -462,9 +498,9 @@
                     <!-- Left Column (Desktop) / Bottom (Mobile): Sacred Invocation & Couple Title -->
                     <div
                         class="order-2 lg:order-1 lg:col-span-7 flex flex-col items-center text-center lg:items-start lg:text-left gap-gutter-md lg:gap-gutter-lg">
-                        <p id="hero-personal-greeting"
+                        <!-- <p id="hero-personal-greeting"
                             class="hidden font-display text-headline-md md:text-headline-lg text-light-primary font-semibold">
-                        </p>
+                        </p> -->
 
                         <div class="flex flex-col gap-gutter-xs sm:gap-gutter-sm">
                             <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance"
@@ -823,30 +859,35 @@
             </section>
 
             <!-- WARM INVITATION MESSAGE SECTION -->
-            <section
-                class="bg-light-surface-container-low border-t border-light-outline-variant py-gutter-xl lg:py-section">
-                <div class="max-w-3xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
-                    <div
-                        class="rounded-xl bg-light-surface-container-lowest border border-zari-gold p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col items-center text-center gap-gutter-sm md:gap-gutter-md">
-                        <span class="material-symbols-outlined text-light-primary text-headline-lg md:text-display-md"
-                            aria-hidden="true">favorite</span>
-                        <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance"
-                            data-design-text-token="display-md" data-i18n="invite.title">
-                            We Wish to See You There
-                        </h2>
-                        <p id="invite-personal-message"
-                            class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty"
-                            data-design-text-token="body-lg">
-                            Your presence and blessings mean the world to us as we begin this sacred chapter together.
-                            We warmly wish to see you and your family in Alwar on 15–16 February 2027 to celebrate with
-                            joy, music, and love.
-                        </p>
-                        <span class="font-mono text-mono-md text-light-secondary uppercase"
-                            data-design-text-token="mono-md" data-i18n="invite.families">With Warmth · Sharma &amp;
-                            Verma Families</span>
+                <section id="custom-message-section"
+                    class="hidden bg-light-surface-container-low border-t border-light-outline-variant py-gutter-xl lg:py-section">
+                    <div class="max-w-3xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+                        <div
+                            class="rounded-xl bg-light-surface-container-lowest border border-zari-gold p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col items-center text-center gap-gutter-sm md:gap-gutter-md">
+                            <span
+                                class="material-symbols-outlined text-light-primary text-headline-lg md:text-display-md"
+                                aria-hidden="true">favorite</span>
+                            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance"
+                                data-design-text-token="display-md" data-i18n="invite.title">
+                                We Wish to See You There
+                            </h2>
+                            <p id="invite-personal-greeting"
+                                class="hidden font-display text-headline-md text-light-primary font-semibold"></p>
+                            <p id="invite-personal-message"
+                                class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty"
+                                data-design-text-token="body-lg">
+                                Your presence and blessings mean the world to us as we begin this sacred chapter
+                                together.
+                                We warmly wish to see you and your family in Alwar on 15–16 February 2027 to celebrate
+                                with
+                                joy, music, and love.
+                            </p>
+                            <span class="font-mono text-mono-md text-light-secondary uppercase"
+                                data-design-text-token="mono-md" data-i18n="invite.families">With Warmth · Agarwal &amp;
+                                Singhal Families</span>
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
         </main>
 
@@ -860,7 +901,8 @@
                         data-i18n="footer.brand">Shubh Vivah · Dr. Pragya &amp; Dr. Shubham</span>
                 </div>
                 <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"
-                    data-i18n="footer.sub">With love from Sharma &amp; Verma Families · Alwar, Rajasthan</span>
+                    data-i18n="footer.sub">With love from Agarwal &amp; Singhal Families · Prayagraj, Uttar Pradesh &
+                    Alwar, Rajasthan</span>
             </div>
             <div class="w-full h-1.5 bg-dupatta-red mt-gutter-lg"></div>
         </footer>
@@ -1101,6 +1143,7 @@
             const hindiParam = params.get('hindi');
             const isHindiInitial = params.has('hindi') && hindiParam !== 'false' && hindiParam !== '0';
             const guestName = (params.get('name') || '').trim();
+            const customMessage = (params.get('message') || '').trim();
 
             let currentLang = isHindiInitial ? 'hi' : 'en';
 
@@ -1109,9 +1152,31 @@
             const langLabelEn = document.getElementById('lang-label-en');
             const langLabelHi = document.getElementById('lang-label-hi');
             const heroGreetingEl = document.getElementById('hero-personal-greeting');
+            const customMessageSection = document.getElementById('custom-message-section');
+            const inviteGreetingEl = document.getElementById('invite-personal-greeting');
             const inviteMessageEl = document.getElementById('invite-personal-message');
+            const doorOverlay = document.getElementById('invite-door-overlay');
+            const doorLeft = document.getElementById('door-left');
+            const doorRight = document.getElementById('door-right');
+            const doorCard = document.getElementById('door-card');
+            const doorGreetingEl = document.getElementById('door-greeting');
+            const doorMessageEl = document.getElementById('door-message');
+            const doorOpenBtn = document.getElementById('door-open-btn');
+            const doorOpenLabel = document.getElementById('door-open-label');
 
             function updateGreeting(lang) {
+                if (doorGreetingEl && doorMessageEl && doorOpenLabel) {
+                    if (lang === 'hi') {
+                        doorGreetingEl.textContent = guestName ? `नमस्ते ${guestName},` : 'सादर नमस्ते!';
+                        doorMessageEl.textContent = 'आशा है आप सकुशल होंगे। डॉ. प्रज्ञा एवं डॉ. शुभम के शुभ विवाह में आपका सादर स्वागत है।';
+                        doorOpenLabel.textContent = 'खोलें';
+                    } else {
+                        doorGreetingEl.textContent = guestName ? `Hi ${guestName},` : 'Welcome!';
+                        doorMessageEl.textContent = "Wish you are doing well. You're invited to celebrate the wedding of Dr. Pragya & Dr. Shubham.";
+                        doorOpenLabel.textContent = 'Open';
+                    }
+                }
+
                 if (heroGreetingEl) {
                     if (guestName) {
                         heroGreetingEl.textContent = lang === 'hi' ? `प्रिय ${guestName},` : `Dear ${guestName},`;
@@ -1122,76 +1187,106 @@
                     }
                 }
 
+                if (customMessageSection) {
+                    customMessageSection.classList.toggle('hidden', !guestName);
+                }
+
+                if (inviteGreetingEl) {
+                    if (guestName) {
+                        inviteGreetingEl.textContent = lang === 'hi' ? `प्रिय ${guestName},` : `Dear ${guestName},`;
+                        inviteGreetingEl.classList.remove('hidden');
+                    } else {
+                        inviteGreetingEl.textContent = '';
+                        inviteGreetingEl.classList.add('hidden');
+                    }
+                }
+
                 if (inviteMessageEl) {
-                    if (lang === 'hi') {
-                        inviteMessageEl.textContent = guestName
-                            ? `प्रिय ${guestName}, जीवन के इस पावन अध्याय की शुरुआत में आपकी उपस्थिति और आशीर्वाद हमारे लिए अत्यंत अमूल्य हैं। हम आपको और आपके परिवार को 15–16 फरवरी 2027 को अलवर में प्रेम, संगीत और आनंद के साथ इस उत्सव में शामिल होने के लिए सादर आमंत्रित करते हैं।`
-                            : 'जीवन के इस पावन अध्याय की शुरुआत में आपकी उपस्थिति और आशीर्वाद हमारे लिए अत्यंत अमूल्य हैं। हम आपको और आपके परिवार को 15–16 फरवरी 2027 को अलवर में प्रेम, संगीत और आनंद के साथ इस उत्सव में शामिल होने के लिए सादर आमंत्रित करते हैं।';
-                    } else {
-                        inviteMessageEl.textContent = guestName
-                            ? `Dear ${guestName}, your presence and blessings mean the world to us as we begin this sacred chapter together. We warmly wish to see you and your family in Alwar on 15–16 February 2027 to celebrate with joy, music, and love.`
-                            : 'Your presence and blessings mean the world to us as we begin this sacred chapter together. We warmly wish to see you and your family in Alwar on 15–16 February 2027 to celebrate with joy, music, and love.';
+                        if (!guestName) {
+                            inviteMessageEl.textContent = '';
+                        } else if (customMessage) {
+                            inviteMessageEl.textContent = customMessage;
+                        } else if (lang === 'hi') {
+                            inviteMessageEl.textContent = 'जीवन के इस पावन अध्याय की शुरुआत में आपकी उपस्थिति और आशीर्वाद हमारे लिए अत्यंत अमूल्य हैं। हम आपको और आपके परिवार को 15–16 फरवरी 2027 को अलवर में प्रेम, संगीत और आनंद के साथ इस उत्सव में शामिल होने के लिए सादर आमंत्रित करते हैं।';
+                        } else {
+                            inviteMessageEl.textContent = 'Your presence and blessings mean the world to us as we begin this sacred chapter together. We warmly wish to see you and your family in Alwar on 15–16 February 2027 to celebrate with joy, music, and love.';
+                        }
                     }
                 }
-            }
 
-            function applyLanguage(lang, syncUrl = false) {
-                currentLang = lang === 'hi' ? 'hi' : 'en';
-                const dict = translations[currentLang];
+                function applyLanguage(lang, syncUrl = false) {
+                    currentLang = lang === 'hi' ? 'hi' : 'en';
+                    const dict = translations[currentLang];
 
-                document.documentElement.lang = currentLang;
-                document.title = dict.pageTitle;
+                    document.documentElement.lang = currentLang;
+                    document.title = dict.pageTitle;
 
-                document.querySelectorAll('[data-i18n]').forEach((el) => {
-                    const key = el.getAttribute('data-i18n');
-                    if (key && dict[key] !== undefined) {
-                        el.textContent = dict[key];
+                    document.querySelectorAll('[data-i18n]').forEach((el) => {
+                        const key = el.getAttribute('data-i18n');
+                        if (key && dict[key] !== undefined) {
+                            el.textContent = dict[key];
+                        }
+                    });
+
+                    document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+                        const key = el.getAttribute('data-i18n-html');
+                        if (key && dict[key] !== undefined) {
+                            el.innerHTML = dict[key];
+                        }
+                    });
+
+                    updateGreeting(currentLang);
+
+                    if (langSwitch && langPill && langLabelEn && langLabelHi) {
+                        const isHi = currentLang === 'hi';
+                        langSwitch.setAttribute('aria-checked', String(isHi));
+                        langPill.style.transform = isHi ? 'translateX(100%)' : 'translateX(0%)';
+                        langLabelEn.classList.toggle('text-light-on-primary', !isHi);
+                        langLabelEn.classList.toggle('text-light-on-surface', isHi);
+                        langLabelHi.classList.toggle('text-light-on-primary', isHi);
+                        langLabelHi.classList.toggle('text-light-on-surface', !isHi);
                     }
-                });
 
-                document.querySelectorAll('[data-i18n-html]').forEach((el) => {
-                    const key = el.getAttribute('data-i18n-html');
-                    if (key && dict[key] !== undefined) {
-                        el.innerHTML = dict[key];
+                    if (syncUrl) {
+                        const nextUrl = new URL(window.location.href);
+                        if (currentLang === 'hi') {
+                            nextUrl.searchParams.set('hindi', 'true');
+                        } else {
+                            nextUrl.searchParams.delete('hindi');
+                        }
+                        window.history.replaceState({}, '', nextUrl.toString());
                     }
-                });
-
-                updateGreeting(currentLang);
-
-                if (langSwitch && langPill && langLabelEn && langLabelHi) {
-                    const isHi = currentLang === 'hi';
-                    langSwitch.setAttribute('aria-checked', String(isHi));
-                    langPill.style.transform = isHi ? 'translateX(100%)' : 'translateX(0%)';
-                    langLabelEn.classList.toggle('text-light-on-primary', !isHi);
-                    langLabelEn.classList.toggle('text-light-on-surface', isHi);
-                    langLabelHi.classList.toggle('text-light-on-primary', isHi);
-                    langLabelHi.classList.toggle('text-light-on-surface', !isHi);
                 }
 
-                if (syncUrl) {
-                    const nextUrl = new URL(window.location.href);
-                    if (currentLang === 'hi') {
-                        nextUrl.searchParams.set('hindi', 'true');
-                    } else {
-                        nextUrl.searchParams.delete('hindi');
-                    }
-                    window.history.replaceState({}, '', nextUrl.toString());
+                if (langSwitch) {
+                    langSwitch.addEventListener('click', () => {
+                        applyLanguage(currentLang === 'en' ? 'hi' : 'en', true);
+                    });
                 }
-            }
 
-            if (langSwitch) {
-                langSwitch.addEventListener('click', () => {
-                    applyLanguage(currentLang === 'en' ? 'hi' : 'en', true);
-                });
-            }
+                if (doorOpenBtn && doorOverlay && doorLeft && doorRight && doorCard) {
+                    doorOpenBtn.addEventListener('click', () => {
+                        doorOverlay.classList.add('pointer-events-none');
+                        doorCard.classList.add('opacity-0', 'scale-95');
+                        doorLeft.classList.add('-translate-x-full');
+                        doorRight.classList.add('translate-x-full');
+                        document.body.classList.remove('overflow-hidden');
 
-            applyLanguage(currentLang, false);
-        })();
+                        setTimeout(() => {
+                            doorOverlay.classList.add('hidden');
+                        }, 950);
+                    });
+                } else {
+                    document.body.classList.remove('overflow-hidden');
+                }
+
+                applyLanguage(currentLang, false);
+            }) ();
     </script>
 
     <script>
-        (function () {
-            const flowerSvg = `
+            (function () {
+                const flowerSvg = `
                 <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                     <path d="M12 12C15 6 22 6 22 12C22 16 17 18 12 12Z" fill="#C2185B" opacity="0.88"/>
                     <path d="M12 12C6 15 6 22 12 22C16 22 18 17 12 12Z" fill="#5E2363" opacity="0.85"/>
@@ -1203,39 +1298,39 @@
                 </svg>
             `;
 
-            const cards = document.querySelectorAll(
-                '.bg-light-surface-container-lowest.rounded-lg, .bg-light-surface-container-lowest.rounded-xl, .bg-light-surface-container-lowest.rounded-md'
-            );
+                const cards = document.querySelectorAll(
+                    '.bg-light-surface-container-lowest.rounded-lg, .bg-light-surface-container-lowest.rounded-xl, .bg-light-surface-container-lowest.rounded-md'
+                );
 
-            cards.forEach((card) => {
-                if (card.classList.contains('festive-card')) return;
-                card.classList.add('festive-card');
+                cards.forEach((card) => {
+                    if (card.classList.contains('festive-card')) return;
+                    card.classList.add('festive-card');
 
-                const lights = document.createElement('div');
-                lights.className = 'card-decor card-lights';
-                lights.setAttribute('aria-hidden', 'true');
-                const bulbCount = card.classList.contains('rounded-md') ? 5 : 9;
-                for (let i = 0; i < bulbCount; i++) {
-                    const bulb = document.createElement('span');
-                    bulb.className = 'card-light-bulb';
-                    lights.appendChild(bulb);
-                }
+                    const lights = document.createElement('div');
+                    lights.className = 'card-decor card-lights';
+                    lights.setAttribute('aria-hidden', 'true');
+                    const bulbCount = card.classList.contains('rounded-md') ? 5 : 9;
+                    for (let i = 0; i < bulbCount; i++) {
+                        const bulb = document.createElement('span');
+                        bulb.className = 'card-light-bulb';
+                        lights.appendChild(bulb);
+                    }
 
-                const flowerTL = document.createElement('div');
-                flowerTL.className = 'card-decor card-flower-tl';
-                flowerTL.setAttribute('aria-hidden', 'true');
-                flowerTL.innerHTML = flowerSvg;
+                    const flowerTL = document.createElement('div');
+                    flowerTL.className = 'card-decor card-flower-tl';
+                    flowerTL.setAttribute('aria-hidden', 'true');
+                    flowerTL.innerHTML = flowerSvg;
 
-                const flowerBR = document.createElement('div');
-                flowerBR.className = 'card-decor card-flower-br';
-                flowerBR.setAttribute('aria-hidden', 'true');
-                flowerBR.innerHTML = flowerSvg;
+                    const flowerBR = document.createElement('div');
+                    flowerBR.className = 'card-decor card-flower-br';
+                    flowerBR.setAttribute('aria-hidden', 'true');
+                    flowerBR.innerHTML = flowerSvg;
 
-                card.appendChild(lights);
-                card.appendChild(flowerTL);
-                card.appendChild(flowerBR);
-            });
-        })();
+                    card.appendChild(lights);
+                    card.appendChild(flowerTL);
+                    card.appendChild(flowerBR);
+                });
+            })();
     </script>
 
     <!-- Background Music -->
@@ -1248,78 +1343,78 @@
     </div>
 
     <script>
-        (() => {
-            const audio = document.getElementById('bg-music');
-            const btn = document.getElementById('music-toggle');
-            const icon = document.getElementById('music-icon');
-            const label = document.getElementById('music-label');
+            (() => {
+                const audio = document.getElementById('bg-music');
+                const btn = document.getElementById('music-toggle');
+                const icon = document.getElementById('music-icon');
+                const label = document.getElementById('music-label');
 
-            if (!audio || !btn || !icon) return;
+                if (!audio || !btn || !icon) return;
 
-            const VOLUME = 0.5;
-            // Removed 'pointerdown' so only completed gestures unlock audio
-            const GESTURES = ['click', 'pointerup', 'touchend', 'keydown'];
-            let userTurnedOff = false;
+                const VOLUME = 0.5;
+                // Removed 'pointerdown' so only completed gestures unlock audio
+                const GESTURES = ['click', 'pointerup', 'touchend', 'keydown'];
+                let userTurnedOff = false;
 
-            audio.volume = VOLUME;
-            audio.muted = false;
-
-            function updateUI() {
-                const playing = !audio.paused && !audio.muted;
-                btn.setAttribute('aria-pressed', String(playing));
-                icon.textContent = playing ? 'music_note' : 'music_off';
-                if (label) label.textContent = playing ? 'Music On' : 'Music Off';
-            }
-
-            async function startMusic() {
                 audio.volume = VOLUME;
                 audio.muted = false;
-                try {
-                    await audio.play();
-                    removeGestureListeners();
-                } catch (error) {
-                    // Expected on initial page load before first user click
+
+                function updateUI() {
+                    const playing = !audio.paused && !audio.muted;
+                    btn.setAttribute('aria-pressed', String(playing));
+                    icon.textContent = playing ? 'music_note' : 'music_off';
+                    if (label) label.textContent = playing ? 'Music On' : 'Music Off';
                 }
-                updateUI();
-            }
 
-            function onFirstGesture(e) {
-                if (userTurnedOff || !audio.paused) {
-                    removeGestureListeners();
-                    return;
+                async function startMusic() {
+                    audio.volume = VOLUME;
+                    audio.muted = false;
+                    try {
+                        await audio.play();
+                        removeGestureListeners();
+                    } catch (error) {
+                        // Expected on initial page load before first user click
+                    }
+                    updateUI();
                 }
-                if (btn.contains(e.target)) return;
-                startMusic();
-            }
 
-            function addGestureListeners() {
-                GESTURES.forEach((type) =>
-                    document.addEventListener(type, onFirstGesture, { capture: true, passive: true }));
-            }
-
-            function removeGestureListeners() {
-                GESTURES.forEach((type) =>
-                    document.removeEventListener(type, onFirstGesture, { capture: true }));
-            }
-
-            btn.addEventListener('click', () => {
-                if (audio.paused || audio.muted) {
-                    userTurnedOff = false;
+                function onFirstGesture(e) {
+                    if (userTurnedOff || !audio.paused) {
+                        removeGestureListeners();
+                        return;
+                    }
+                    if (btn.contains(e.target)) return;
                     startMusic();
-                } else {
-                    userTurnedOff = true;
-                    audio.pause();
-                    removeGestureListeners();
                 }
-            });
 
-            ['play', 'playing', 'pause', 'ended', 'volumechange'].forEach((type) =>
-                audio.addEventListener(type, updateUI));
+                function addGestureListeners() {
+                    GESTURES.forEach((type) =>
+                        document.addEventListener(type, onFirstGesture, { capture: true, passive: true }));
+                }
 
-            updateUI();
-            addGestureListeners();
-            startMusic(); // Will succeed automatically only if browser MEI allows it
-        })();
+                function removeGestureListeners() {
+                    GESTURES.forEach((type) =>
+                        document.removeEventListener(type, onFirstGesture, { capture: true }));
+                }
+
+                btn.addEventListener('click', () => {
+                    if (audio.paused || audio.muted) {
+                        userTurnedOff = false;
+                        startMusic();
+                    } else {
+                        userTurnedOff = true;
+                        audio.pause();
+                        removeGestureListeners();
+                    }
+                });
+
+                ['play', 'playing', 'pause', 'ended', 'volumechange'].forEach((type) =>
+                    audio.addEventListener(type, updateUI));
+
+                updateUI();
+                addGestureListeners();
+                startMusic(); // Will succeed automatically only if browser MEI allows it
+            })();
     </script>
 
 </body>
